@@ -318,14 +318,14 @@
 
   <section class="body-copy after-scrolly">
     <p>
-      Michael Koerber, former deputy director of the EPA’s air quality division, said Memphis is clearly “not
+      Michael Koerber, a former EPA official, said Memphis is clearly “not
       meeting the ozone standard.”
     </p>
 
     <blockquote class="pull-quote">
       <p>
         “That’s what the data says, and nobody can argue that,” Koerber said, who served as deputy director of
-        the EPA’s air quality division under the Obama administration [CK].
+        the EPA’s air quality division.
       </p>
     </blockquote>
 
@@ -360,7 +360,7 @@
 
     <p>
       In June last year, the Southern Environmental Law Center filed a petition to the Environmental Protection
-      Agency to designate the Memphis area in “non-attainment” of the ozone standard. TK There has been no
+      Agency to designate the Memphis area in “non-attainment” of the ozone standard. There has been no
       response from authorities yet.
     </p>
 
@@ -445,27 +445,36 @@
     <h2 class="methodology-heading">Methodology</h2>
 
     <p>
-      The ozone data in this article comes from the Environmental Protection Agency’s Air Quality System (AQS),
-      which stores ambient air quality data from monitors across the U.S. For “recent days” where AQS data is not
-      available, the EPA reports preliminary data from AirNow, an EPA data partnership. In the Memphis metropolitan
-      area (Shelby County, TN; Crittenden County, AR; and DeSoto County, MS), data was accessed for five monitors
-      consistently reporting data between 2006 and 2026, as well as an additional monitor in South Memphis that
-      started reporting in July 2026. For each site and for the area as a whole, we calculated the number of days
-      per year where the daily eight-hour maximum exceeded the EPA’s current ozone standard (70 ppb) as well as the
-      2023 recommended standard (55 ppb).
+      The ozone data in this article comes from the Environmental Protection Agency’s
+      <a href="https://www.epa.gov/outdoor-air-quality-data/download-daily-data" target="_blank" rel="noopener noreferrer"
+        >Air Quality System</a
+      > (AQS), which stores ambient air quality data from monitors across the U.S. For “recent days” where AQS data
+      is not available, the EPA reports preliminary data from AirNow, an EPA data partnership. In the Memphis
+      metropolitan area (Shelby County, TN; Crittenden County, AR; and DeSoto County, MS), we accessed data for
+      five monitors consistently reporting between 2006 and 2026, as well as an additional monitor in South Memphis
+      that started reporting in July 2026. For each site and for the area as a whole, we calculated the number of
+      days per year where the daily eight-hour maximum exceeded the EPA’s current ozone standard (70 ppb) as well as
+      the 2023 recommended standard (55 ppb).
     </p>
 
     <p>
       The analysis also analyzes EPA ozone data using the American Lung Association’s grading methodology, as
-      reported in “State of the Air 2026.” We took the highest daily eight-hour ozone reading of all monitors in
+      reported in “<a
+        href="https://www.lung.org/getmedia/32f0646d-c5de-4501-b0ac-07cd63c974d4/State-of-the-Air-2026-Report.pdf"
+        target="_blank"
+        rel="noopener noreferrer">State of the Air 2026</a
+      >.” We took the highest daily eight-hour ozone reading of all monitors in
       each of the three Memphis-area counties and calculated a weighted average for each rolling three-year period
       based on the number of days that fall within each unhealthy Air Quality Index category (Code Orange or
       worse). The final number was assigned a grade (A-F) based on the ALA’s grading thresholds.
     </p>
 
     <p>
-      The article also uses the EPA’s officially reported design values, which describe a location’s ozone levels
-      relative to the level of the National Ambient Air Quality Standards (NAAQS). Ozone design values represent
+      The article also uses the EPA’s officially reported
+      <a href="https://www.epa.gov/air-trends/air-quality-design-values" target="_blank" rel="noopener noreferrer"
+        >design values</a
+      >, which describe a location’s ozone levels relative to the level of the National Ambient Air Quality
+      Standards (NAAQS). Ozone design values represent
       the three-year average of the fourth-highest daily maximum ozone levels over an eight-hour period, after the
       EPA eliminates days affected by “exceptional” events. We analyzed the number of places (core-based
       statistical areas) designated in non-attainment with the current standard and those that are listed as
@@ -480,8 +489,8 @@
     </p>
 
     <p>
-      More details and code on
-      <a href="https://github.com/agwaterdesk/memphis-ozone" target="_blank" rel="noopener noreferrer">Github</a>.
+      Full methodology and code on
+      <a href="https://github.com/agwaterdesk/2026-memphis-ozone" target="_blank" rel="noopener noreferrer">Github</a>.
     </p>
   </section>
 </main>
