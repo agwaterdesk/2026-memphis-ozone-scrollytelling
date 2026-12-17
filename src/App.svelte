@@ -140,7 +140,7 @@
   // Chart-centered detection
   let overlayStickyEl;
   let chartCenteredOverlay = $state(false);
-  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.4 : 0;
+  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.5 : 0;
 
   $effect(() => {
     if (!overlayStickyEl || chartCenteredOverlay) return;

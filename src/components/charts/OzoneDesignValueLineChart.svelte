@@ -459,6 +459,12 @@
     color: #262626;
   }
 
+  @media (max-width: 760px) {
+    .legend {
+      gap: 0.2rem 0.8rem;
+    }
+  }
+
   .legend li {
     display: flex;
     align-items: center;
