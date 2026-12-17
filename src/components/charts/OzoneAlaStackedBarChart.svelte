@@ -266,11 +266,15 @@
   }
 
   .grade-cell.grade-cell-vertical {
-    height: 22px;
+    height: 17px;
+  }
+
+  .grade-cell-vertical .grade-letter {
+    font-size: 12px;
   }
 
   .grade-table.grade-table-mobile {
-    border-spacing: 3px 4px !important;
+    border-spacing: 3px 3px !important;
   }
 
   .grade-letter {

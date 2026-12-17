@@ -145,7 +145,7 @@
     if (!overlayStickyEl || chartCenteredOverlay) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.intersectionRatio >= 0.95) {
+        if (entry.intersectionRatio >= 0.5) {
           chartCenteredOverlay = true;
         }
       },
@@ -785,7 +785,7 @@
     border-radius: 8px;
     box-shadow: 0 1px 10px rgba(0, 0, 0, 0.08);
     transition: opacity 0.3s ease;
-    opacity: 0.45;
+    opacity: 0.5;
   }
 
   .step.active p {
