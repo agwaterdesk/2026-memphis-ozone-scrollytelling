@@ -486,7 +486,7 @@
     </p>
 
     <p>
-      The analysis also analyzes EPA ozone data using the American Lung Association’s grading methodology, as
+      We also analyzed EPA ozone data using the American Lung Association’s grading methodology, as
       reported in “<a
         href="https://www.lung.org/getmedia/32f0646d-c5de-4501-b0ac-07cd63c974d4/State-of-the-Air-2026-Report.pdf"
         target="_blank"

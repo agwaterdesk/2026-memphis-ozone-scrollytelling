@@ -351,21 +351,38 @@
   }
 
   .legend {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
     gap: 0.6rem 1.1rem;
-    margin: 0.75rem 0 0;
-    padding: 0;
+    margin: 0.75rem 0 0 !important;
+    padding: 0 !important;
     font-size: 12.5px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #262626;
   }
 
+  @media (max-width: 760px) {
+    .legend {
+      gap: 0.4rem 0.6rem;
+      font-size: 10.5px;
+    }
+
+    .swatch {
+      width: 10px;
+      height: 10px;
+    }
+  }
+
   .legend li {
-    display: flex;
-    align-items: center;
+    display: flex !important;
+    align-items: center !important;
     gap: 0.4rem;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: nowrap;
   }
 
   .swatch {

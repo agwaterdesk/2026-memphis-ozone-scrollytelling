@@ -2970,7 +2970,7 @@ v_fog_pos=fog_position((u_normalize_matrix*vec4(globe_pos,1.0)).xyz);
       five monitors consistently reporting between 2006 and 2026, as well as an additional monitor in South Memphis
       that started reporting in July 2026. For each site and for the area as a whole, we calculated the number of
       days per year where the daily eight-hour maximum exceeded the EPA’s current ozone standard (70 ppb) as well as
-      the 2023 recommended standard (55 ppb).</p> <p class="svelte-1n46o8q">The analysis also analyzes EPA ozone data using the American Lung Association’s grading methodology, as
+      the 2023 recommended standard (55 ppb).</p> <p class="svelte-1n46o8q">We also analyzed EPA ozone data using the American Lung Association’s grading methodology, as
       reported in “<a href="https://www.lung.org/getmedia/32f0646d-c5de-4501-b0ac-07cd63c974d4/State-of-the-Air-2026-Report.pdf" target="_blank" rel="noopener noreferrer" class="svelte-1n46o8q">State of the Air 2026</a>.” We took the highest daily eight-hour ozone reading of all monitors in
       each of the three Memphis-area counties and calculated a weighted average for each rolling three-year period
       based on the number of days that fall within each unhealthy Air Quality Index category (Code Orange or
