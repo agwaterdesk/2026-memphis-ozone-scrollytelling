@@ -83,6 +83,12 @@
   .chart-wrap {
     position: relative;
     width: 100%;
+    /* Lets the @container rule below respond to this chart's own rendered
+       width -- which depends on which column it lands in (desktop
+       side-by-side vs. mobile single-column) -- rather than guessing at
+       viewport-width breakpoints that don't track the actual space
+       available to it. */
+    container-type: inline-size;
   }
 
   .chart-title {
@@ -171,6 +177,21 @@
     font-size: 11px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #9a9a9a;
+  }
+
+  /* Once this chart's own rendered width gets tight -- whether that's a
+     narrow phone screen or just a cramped desktop column -- thin the year
+     labels down to every third one (keeping the first and last) so the
+     remaining ones aren't squished unreadable. The color cells themselves
+     stay for every year; only the header text above them is thinned. */
+  @container (max-width: 480px) {
+    .year-head {
+      visibility: hidden;
+    }
+
+    .year-head:nth-child(3n + 2) {
+      visibility: visible;
+    }
   }
 
   /* Narrow sticky-chart columns (phones, and some tablet widths in the

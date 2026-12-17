@@ -516,10 +516,6 @@
   }
 
   .lede {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
     max-width: 640px;
     margin: 0 auto;
     font-size: 1.15rem;
@@ -629,10 +625,18 @@
 
   .pull-quote {
     margin: 0 0 1.25rem;
+    padding: 0;
+    border: none;
+    font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif,
+      "Apple Color Emoji", "Segoe UI Emoji";
   }
 
   .pull-quote p {
     margin: 0;
+    font-size: 1.1rem;
+    font-style: normal;
+    line-height: 1.7;
+    color: #262626;
   }
 
   /* Sticky-over-scroll layout */
@@ -712,6 +716,12 @@
     align-self: start;
     height: fit-content;
     padding: 1rem;
+    /* Grid items default to min-width: auto, which lets a wide intrinsic
+       child (like the ALA chart's <table>, with 10+ unbreakable year
+       columns) force this item past its track and overflow off the right
+       edge. min-width: 0 lets it actually shrink to fit, like the SVG-based
+       charts already do. */
+    min-width: 0;
   }
 
   .step {
@@ -770,6 +780,11 @@
 
   .methodology p {
     margin: 0 0 1rem;
+    font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif,
+      "Apple Color Emoji", "Segoe UI Emoji";
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #4d4d4d;
   }
 
   .methodology p:last-child {
@@ -790,6 +805,10 @@
     .sticky-chart {
       position: sticky;
       top: 1.5rem;
+    }
+
+    .step {
+      justify-content: center;
     }
   }
 </style>

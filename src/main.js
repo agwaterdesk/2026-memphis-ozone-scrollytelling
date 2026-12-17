@@ -16,6 +16,11 @@ if (!target) {
   )
 }
 
+// Clear any placeholder content (e.g. the "Loading..." text in the embed
+// snippet) before mounting -- Svelte's mount() appends into the target, it
+// doesn't replace its existing children.
+target.innerHTML = ''
+
 const app = mount(App, { target })
 
 export default app
