@@ -48,11 +48,11 @@
 
   <div class="table-scroll">
     {#if $isMobile}
-      <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
+      <table class="grade-table grade-table-mobile" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
         <colgroup>
           <col class="corner-col-year" />
           {#each counties as c (c.key)}
-            <col />
+            <col class="county-col" />
           {/each}
         </colgroup>
         <thead>
@@ -168,20 +168,24 @@
   }
 
   .grade-table.grade-table-fixed-width {
-    width: 524px !important;
+    width: fit-content !important;
     max-width: 100% !important;
   }
 
   .year-col {
-    width: 40px !important;
+    width: 32px !important;
   }
 
   .corner-col {
-    width: 92px !important;
+    width: 80px !important;
   }
 
   .corner-col-year {
     width: 44px !important;
+  }
+
+  .county-col {
+    width: calc((100% - 44px) / 3) !important;
   }
 
   .corner,
@@ -258,7 +262,11 @@
   }
 
   .grade-cell.grade-cell-vertical {
-    height: 28px;
+    height: 22px;
+  }
+
+  .grade-table.grade-table-mobile {
+    border-spacing: 3px 4px !important;
   }
 
   .grade-letter {
