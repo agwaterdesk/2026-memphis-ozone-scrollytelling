@@ -181,19 +181,6 @@
   }
 
   @container (max-width: 480px) {
-    .year-head {
-      visibility: hidden;
-    }
-
-    .year-head:nth-child(3n + 2) {
-      visibility: visible;
-    }
-  }
-
-  /* Narrow sticky-chart columns (phones, and some tablet widths in the
-     side-by-side scrolly layout) get tighter cells rather than a
-     horizontal scrollbar, so all 10 years stay visible at once. */
-  @media (max-width: 480px) {
     .corner-col,
     .corner {
       width: 64px;
@@ -206,6 +193,11 @@
     .year-head {
       font-size: 9.5px;
       padding: 0 1px 3px;
+      visibility: hidden;
+    }
+
+    .year-head:nth-child(3n + 2) {
+      visibility: visible;
     }
 
     .grade-cell {

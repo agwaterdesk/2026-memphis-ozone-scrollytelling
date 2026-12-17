@@ -544,11 +544,7 @@
     margin: 0 0 1rem;
   }
 
-  .lede p:first-child {
-    font-weight: 700;
-  }
-
-  .body-copy {
+.body-copy {
     max-width: 640px;
     margin: 2.5rem auto;
     font-size: 1.1rem;
@@ -735,6 +731,12 @@
     height: fit-content;
     padding: 1rem;
     min-width: 0;
+  }
+
+  @media (min-width: 761px) {
+    .sticky-chart :global(.axis text) {
+      font-size: 13px;
+    }
   }
 
   .step {
