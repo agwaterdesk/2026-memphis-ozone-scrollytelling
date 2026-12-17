@@ -374,7 +374,7 @@
     </li>
   </ul>
 
-  <p class="chart-source">Source: Design values for the five Memphis-area monitors operating through 2025</p>
+  <p class="chart-source">Source: EPA Air Quality Design Values</p>
 </div>
 
 <style>

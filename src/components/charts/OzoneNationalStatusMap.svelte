@@ -171,7 +171,7 @@
     </li>
   </ul>
 
-  <p class="chart-source">Source: EPA NAAQS</p>
+  <p class="chart-source">Source: EPA Air Quality Design Values</p>
 </div>
 
 <style>
