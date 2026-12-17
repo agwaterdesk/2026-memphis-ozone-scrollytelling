@@ -24,6 +24,10 @@
     return label.replace(/\s*Co\.,/, ",");
   }
 
+  function mobileCountyLabel(label) {
+    return label.replace(/\s*Co\.,\s*\w+$/, "");
+  }
+
   // Partial-year marker
   function isPartialYear(yearRow) {
     return Object.values(yearRow.counties).some((cell) => cell?.partial);
@@ -46,7 +50,7 @@
     {#if $isMobile}
       <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
         <colgroup>
-          <col class="corner-col" />
+          <col class="corner-col-year" />
           {#each counties as c (c.key)}
             <col />
           {/each}
@@ -60,7 +64,7 @@
                 class="county-head-vertical"
                 class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}
               >
-                {shortLabel(c.label)}
+                {mobileCountyLabel(c.label)}
               </th>
             {/each}
           </tr>
@@ -164,16 +168,20 @@
   }
 
   .grade-table.grade-table-fixed-width {
-    width: auto !important;
+    width: 524px !important;
     max-width: 100% !important;
   }
 
   .year-col {
-    width: 40px;
+    width: 40px !important;
   }
 
   .corner-col {
-    width: 92px;
+    width: 92px !important;
+  }
+
+  .corner-col-year {
+    width: 44px !important;
   }
 
   .corner,
@@ -233,7 +241,7 @@
     color: #262626;
     text-align: left;
     line-height: 1.2;
-    padding-right: 6px;
+    padding-right: 2px;
   }
 
   .grade-cell {

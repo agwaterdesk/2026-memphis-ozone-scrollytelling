@@ -626,13 +626,13 @@
   }
 
   .map-frame {
-    width: 55%;
-    max-width: 950px;
+    width: 65%;
+    max-width: 1100px;
     margin: 0 auto;
   }
 
   .map-title {
-    max-width: 950px;
+    max-width: 1100px;
     margin: 0 auto 1rem;
     font-size: 18px;
     font-weight: 700;
@@ -855,6 +855,14 @@
 
     .scrolly-section :global(.scrolly-steps) {
       margin-top: 0;
+    }
+
+    .lede,
+    .body-copy,
+    .pull-quote p,
+    .overlay-card,
+    .step p {
+      font-size: 1rem;
     }
   }
 </style>

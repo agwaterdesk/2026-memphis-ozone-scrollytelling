@@ -7,6 +7,7 @@
   import "mapbox-gl/dist/mapbox-gl.css";
   import statusData from "../../data/ozoneNationalStatus.geo.json";
   import basinOutline from "../../data/mississippiRiverBasin.geo.json";
+  import { isMobile } from "../../utils/viewport.js";
 
   let { height = 680 } = $props();
 
@@ -64,16 +65,21 @@
 
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
 
+    function fitConus() {
+      map.fitBounds(CONUS_BOUNDS, { padding: $isMobile ? 20 : 0, duration: 0 });
+      if (!$isMobile) map.setZoom(map.getZoom() + 0.3);
+    }
+
     resizeObserver = new ResizeObserver(() => {
       if (!map) return;
       map.resize();
-      map.fitBounds(CONUS_BOUNDS, { padding: 20, duration: 0 });
+      fitConus();
     });
     resizeObserver.observe(mapContainer);
 
     map.on("load", () => {
       map.resize();
-      map.fitBounds(CONUS_BOUNDS, { padding: 20, duration: 0 });
+      fitConus();
 
       // Basin outline (backdrop)
       map.addSource("mississippi-basin", { type: "geojson", data: basinOutline });

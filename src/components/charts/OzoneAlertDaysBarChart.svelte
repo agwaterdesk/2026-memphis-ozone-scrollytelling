@@ -265,12 +265,14 @@
   }
 
   .legend {
-    list-style: none;
-    display: flex;
-    flex-wrap: nowrap;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
     gap: 0.6rem 1.1rem;
-    margin: 0.75rem 0 0;
-    padding: 0;
+    margin: 0.75rem 0 0 !important;
+    padding: 0 !important;
     font-size: 12.5px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #262626;
@@ -289,9 +291,11 @@
   }
 
   .legend li {
-    display: flex;
-    align-items: center;
+    display: flex !important;
+    align-items: center !important;
     gap: 0.4rem;
+    margin: 0 !important;
+    padding: 0 !important;
     opacity: 1;
     white-space: nowrap;
     transition: opacity 0.3s ease;

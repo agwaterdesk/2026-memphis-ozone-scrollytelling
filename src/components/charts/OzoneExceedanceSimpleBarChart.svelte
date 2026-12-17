@@ -140,56 +140,16 @@
       .attr("y", (d) => y(d.value))
       .attr("height", (d) => innerH - y(d.value));
 
-    // Value labels
-    const labelSel = d3.select(gBars).selectAll("text.bar-label").data(revealed ? visibleBars : [], (d) => d.year);
-    labelSel.exit().remove();
-    const labelEntered = labelSel
-      .enter()
-      .append("text")
-      .attr("class", "bar-label")
-      .attr("x", (d) => x0(d.year) + x0.bandwidth() / 2)
-      .attr("y", (d) => y(d.value) - 5)
-      .attr("opacity", 0);
-
-    const labelMerged = labelEntered
-      .merge(labelSel)
-      .attr("text-anchor", "middle")
-      .text((d) => d.value);
-
-    labelMerged
-      .transition("layout")
-      .duration(layoutDuration)
-      .ease(d3.easeCubicOut)
-      .attr("x", (d) => x0(d.year) + x0.bandwidth() / 2)
-      .attr("y", (d) => y(d.value) - 5);
-
-    const labelByYear = new Map();
-    labelMerged.each(function (d) {
-      labelByYear.set(d.year, this);
-    });
-
     merged.each(function (d) {
       const node = this;
       const targetY = y(d.value);
       const targetH = innerH - targetY;
-      const labelNode = labelByYear.get(d.year);
-      const labelOpacity = selected(d) ? 1 : 0.15;
 
       if (!revealed) return;
-      if (node.dataset.wasGrown) {
-        // Label reveal guard
-        if (labelNode && labelNode.dataset.labelShown === "true") {
-          d3.select(labelNode).attr("opacity", labelOpacity);
-        }
-        return;
-      }
+      if (node.dataset.wasGrown) return;
 
       if ($reducedMotion || entrance === "instant") {
         d3.select(node).attr("y", targetY).attr("height", targetH);
-        if (labelNode) {
-          d3.select(labelNode).attr("opacity", labelOpacity);
-          labelNode.dataset.labelShown = "true";
-        }
       } else {
         const delay = visibleBars.indexOf(d) * 45;
         d3.select(node)
@@ -199,16 +159,6 @@
           .ease(d3.easeCubicOut)
           .attr("y", targetY)
           .attr("height", targetH);
-        if (labelNode) {
-          d3.select(labelNode)
-            .transition("label-reveal")
-            .delay(delay + 700)
-            .duration(150)
-            .attr("opacity", labelOpacity)
-            .on("end", () => {
-              labelNode.dataset.labelShown = "true";
-            });
-        }
       }
       node.dataset.grown = "true";
     });
@@ -227,15 +177,6 @@
       .transition("highlight")
       .duration(duration)
       .attr("opacity", (d) => (selected(d) ? 1 : 0.18));
-    // Label reveal guard
-    d3.select(gBars)
-      .selectAll("text.bar-label")
-      .filter(function () {
-        return this.dataset.labelShown === "true";
-      })
-      .transition("highlight")
-      .duration(duration)
-      .attr("opacity", (d) => (selected(d) ? 1 : 0.15));
   });
 </script>
 
@@ -288,20 +229,11 @@
     :global(.axis text) {
       font-size: 22px;
     }
-    :global(text.bar-label) {
-      display: none;
-    }
   }
 
   :global(.axis line),
   :global(.axis path) {
     stroke: #c9d2d5;
-  }
-
-  :global(text.bar-label) {
-    fill: #404040;
-    font-size: 10px;
-    font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
   .partial-note {
