@@ -30,6 +30,10 @@
   const x0 = $derived(d3.scaleBand().domain(years).range([0, innerW]).paddingInner(0.3).paddingOuter(0.12));
 
   const maxTotal = $derived(d3.max(data.years, (d) => d.total));
+
+  const highlightSingleYear = $derived(
+    highlightYears != null && highlightYears[0] === highlightYears[1] ? highlightYears[0] : null
+  );
   const y = $derived(d3.scaleLinear().domain([0, Math.max(maxTotal, 1) * 1.15]).range([innerH, 0]).nice());
 
   $effect(() => {
@@ -85,7 +89,7 @@
     const labelSel = d3
       .select(gBars)
       .selectAll("text.bar-label")
-      .data(revealed ? data.years : [], (d) => d.year);
+      .data(revealed && highlightSingleYear != null ? data.years.filter((d) => d.year === highlightSingleYear) : [], (d) => d.year);
     labelSel.exit().remove();
     const labelEntered = labelSel
       .enter()
@@ -104,7 +108,7 @@
 
     const labelByYear = new Map();
     labelMerged.each(function (d) {
-      labelByYear.set(d.year, this);
+      labelByYear.set(String(d.year), this);
     });
 
     entered
@@ -132,9 +136,21 @@
 
         if (!revealed) return;
         if (node.dataset.grown) {
-          // Label reveal guard
-          if (labelNode && labelNode.dataset.labelShown === "true") {
-            d3.select(labelNode).attr("opacity", 1);
+          if (labelNode) {
+            if (labelNode.dataset.labelShown === "true") {
+              d3.select(labelNode).attr("opacity", 1);
+            } else if ($reducedMotion) {
+              d3.select(labelNode).attr("opacity", 1);
+              labelNode.dataset.labelShown = "true";
+            } else {
+              d3.select(labelNode)
+                .transition("label-reveal")
+                .duration(150)
+                .attr("opacity", 1)
+                .on("end", () => {
+                  labelNode.dataset.labelShown = "true";
+                });
+            }
           }
           return;
         }
@@ -249,7 +265,7 @@
       font-size: 22px;
     }
     :global(text.bar-label) {
-      display: none;
+      font-size: 24px;
     }
   }
 
@@ -259,8 +275,9 @@
   }
 
   :global(text.bar-label) {
-    fill: #404040;
-    font-size: 10px;
+    fill: #262626;
+    font-size: 13px;
+    font-weight: 700;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 

@@ -145,11 +145,11 @@
     if (!overlayStickyEl || chartCenteredOverlay) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.intersectionRatio >= 0.5) {
+        if (entry.intersectionRatio >= 0.25) {
           chartCenteredOverlay = true;
         }
       },
-      { threshold: [0, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99, 1] }
+      { threshold: [0, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99, 1] }
     );
     io.observe(overlayStickyEl);
     return () => io.disconnect();
@@ -231,7 +231,7 @@
     <p>Smog is back in Memphis.</p>
     <p>
       Since July 1 of this year, levels of ozone, a gas that can cause dangerous respiratory problems, have
-      exceeded the legal limit on at least 18 days in the Memphis area. That’s according to data from the
+      exceeded the legal limit on at least 19 days in the Memphis area. That’s according to data from the
       Environmental Protection Agency’s Air Quality System.
     </p>
   </section>

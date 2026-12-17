@@ -1,7 +1,7 @@
 {
   "source": "Memphis_Ozone_Trends_2006-2026.ipynb, Section 5 (area-wide exceedance days: max reading across all Memphis-area EPA monitors each day)",
   "note": "'current' and 'casac' are cumulative counts (days at or above that level), not mutually exclusive bands -- 'casac' already includes every day counted in 'current'. Use 'days_55_to_70_only' (casac - current) for the non-overlapping 55-70 ppb band; current + days_55_to_70_only = casac.",
-  "data_through": "2026-12-10",
+  "data_through": "2026-12-16",
   "standards": {
     "current": {
       "label": "Current EPA standard (70 ppb)",
@@ -157,9 +157,9 @@
     },
     {
       "year": 2026,
-      "current": 18,
+      "current": 19,
       "casac": 82,
-      "days_55_to_70_only": 64,
+      "days_55_to_70_only": 63,
       "partial_year": true
     }
   ]

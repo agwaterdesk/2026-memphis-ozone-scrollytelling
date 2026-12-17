@@ -71,6 +71,7 @@ export const exceedanceSimpleSideSteps = [
   {
     id: "exceedance-simple-side-rising-again",
     minYear: 2006,
+    highlightYears: [2021, 2026],
     text: "But since 2021, ozone has been rising again.",
   },
   {

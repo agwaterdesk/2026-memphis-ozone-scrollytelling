@@ -22,7 +22,7 @@
   // Current-year red
   const CURRENT_YEAR_RED = "#c0392b";
 
-  let gx, gy, gBars;
+  let gx, gy, gBars, gLabels;
 
   // minYear ratchet
   let shownMinYear = $state(null);
@@ -94,6 +94,10 @@
     }))
   );
 
+  const highlightSingleYear = $derived(
+    highlightYears != null && highlightYears[0] === highlightYears[1] ? highlightYears[0] : null
+  );
+
   $effect(() => {
     if (!gBars) return;
     const layoutDuration = $reducedMotion ? 0 : 600;
@@ -140,16 +144,60 @@
       .attr("y", (d) => y(d.value))
       .attr("height", (d) => innerH - y(d.value));
 
+    const labelSel = d3
+      .select(gLabels)
+      .selectAll("text.bar-value")
+      .data(highlightSingleYear == null ? [] : visibleBars.filter((d) => d.yearNum === highlightSingleYear), (d) => d.year);
+    labelSel.exit().remove();
+    const labelEntered = labelSel
+      .enter()
+      .append("text")
+      .attr("class", "bar-value")
+      .attr("text-anchor", "middle")
+      .attr("opacity", 0);
+    const labelMerged = labelEntered
+      .merge(labelSel)
+      .attr("x", (d) => x0(d.year) + x0.bandwidth() / 2)
+      .attr("y", (d) => y(d.value) - 8)
+      .text((d) => d.value);
+    const labelByYear = new Map();
+    labelMerged.each(function (d) {
+      labelByYear.set(d.year, this);
+    });
+
     merged.each(function (d) {
       const node = this;
       const targetY = y(d.value);
       const targetH = innerH - targetY;
+      const labelNode = labelByYear.get(d.year);
 
       if (!revealed) return;
-      if (node.dataset.wasGrown) return;
+      if (node.dataset.wasGrown) {
+        if (labelNode) {
+          if (labelNode.dataset.labelShown === "true") {
+            d3.select(labelNode).attr("opacity", 1);
+          } else if ($reducedMotion) {
+            d3.select(labelNode).attr("opacity", 1);
+            labelNode.dataset.labelShown = "true";
+          } else {
+            d3.select(labelNode)
+              .transition("label-reveal")
+              .duration(150)
+              .attr("opacity", 1)
+              .on("end", () => {
+                labelNode.dataset.labelShown = "true";
+              });
+          }
+        }
+        return;
+      }
 
       if ($reducedMotion || entrance === "instant") {
         d3.select(node).attr("y", targetY).attr("height", targetH);
+        if (labelNode) {
+          d3.select(labelNode).attr("opacity", 1);
+          labelNode.dataset.labelShown = "true";
+        }
       } else {
         const delay = visibleBars.indexOf(d) * 45;
         d3.select(node)
@@ -159,6 +207,16 @@
           .ease(d3.easeCubicOut)
           .attr("y", targetY)
           .attr("height", targetH);
+        if (labelNode) {
+          d3.select(labelNode)
+            .transition("label-reveal")
+            .delay(delay)
+            .duration(700)
+            .attr("opacity", 1)
+            .on("end", () => {
+              labelNode.dataset.labelShown = "true";
+            });
+        }
       }
       node.dataset.grown = "true";
     });
@@ -178,6 +236,7 @@
       .duration(duration)
       .attr("opacity", (d) => (selected(d) ? 1 : 0.18));
   });
+
 </script>
 
 <div class="chart-wrap">
@@ -188,6 +247,7 @@
       <g bind:this={gx} transform="translate(0,{innerH})" class="axis axis-x"></g>
       <g bind:this={gy} class="axis axis-y"></g>
       <g bind:this={gBars}></g>
+      <g bind:this={gLabels}></g>
     </g>
   </svg>
 
@@ -248,5 +308,18 @@
     font-size: 11px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #9a9a9a;
+  }
+
+  :global(text.bar-value) {
+    fill: #262626;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+
+  @media (max-width: 760px) {
+    :global(text.bar-value) {
+      font-size: 24px;
+    }
   }
 </style>
