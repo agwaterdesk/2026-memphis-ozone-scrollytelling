@@ -96,13 +96,13 @@
       .append("text")
       .attr("class", "bar-label")
       .attr("x", (d) => x0(String(d.year)) + x0.bandwidth() / 2)
-      .attr("y", (d) => y(d.total) - 5)
+      .attr("y", (d) => y(d.total) - ($isMobile ? 14 : 5))
       .attr("opacity", 0);
 
     const labelMerged = labelEntered
       .merge(labelSel)
       .attr("x", (d) => x0(String(d.year)) + x0.bandwidth() / 2)
-      .attr("y", (d) => y(d.total) - 5)
+      .attr("y", (d) => y(d.total) - ($isMobile ? 14 : 5))
       .attr("text-anchor", "middle")
       .text((d) => (d.total ? d.total : ""));
 
@@ -264,9 +264,6 @@
     :global(.axis text) {
       font-size: 22px;
     }
-    :global(text.bar-label) {
-      font-size: 24px;
-    }
   }
 
   :global(.axis line),
@@ -279,6 +276,12 @@
     font-size: 13px;
     font-weight: 700;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+
+  @media (max-width: 760px) {
+    :global(text.bar-label) {
+      font-size: 26px;
+    }
   }
 
   .legend {

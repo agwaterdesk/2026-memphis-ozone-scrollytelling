@@ -131,7 +131,7 @@
     {/if}
   </div>
 
-  <p class="partial-note">*2026 data is through Dec. 10</p>
+  <p class="partial-note">*2026 data is through Dec. 16</p>
   <p class="chart-source">Source: EPA Air Quality System/AirNow daily ozone data, graded using the American Lung Association's "State of the Air" severity-weighted methodology</p>
 </div>
 

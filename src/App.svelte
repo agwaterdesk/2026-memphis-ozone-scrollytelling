@@ -140,16 +140,17 @@
   // Chart-centered detection
   let overlayStickyEl;
   let chartCenteredOverlay = $state(false);
+  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.4 : 0;
 
   $effect(() => {
     if (!overlayStickyEl || chartCenteredOverlay) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.intersectionRatio >= 0.4) {
+        if (entry.intersectionRatio >= 0.6) {
           chartCenteredOverlay = true;
         }
       },
-      { threshold: [0, 0.1, 0.25, 0.4, 0.5, 0.75, 0.9, 0.95, 0.99, 1] }
+      { threshold: [0, 0.1, 0.25, 0.4, 0.5, 0.6, 0.75, 0.9, 0.95, 0.99, 1] }
     );
     io.observe(overlayStickyEl);
     return () => io.disconnect();
@@ -243,7 +244,7 @@
       </div>
     </div>
 
-    <Scrolly bind:value={activeIndexOverlay}>
+    <Scrolly bind:value={activeIndexOverlay} top={overlayStepTop}>
       {#each flatStepsOverlay as step, i (step.id)}
         <div class="overlay-step" class:active={activeIndexOverlay === i}>
           {#if step.text}

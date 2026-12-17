@@ -93,6 +93,7 @@ export const exceedanceStandardSteps = [
   {
     id: "exceedance-standard-recap",
     reveal: true,
+    entrance: "instant",
     minYear: 2006,
     text: "We’ve already referenced days exceeding the EPA’s current ozone limit, which was set in 2015 at 70 parts per billion. That means that out of every billion air molecules, ozone makes up 70.",
   },
