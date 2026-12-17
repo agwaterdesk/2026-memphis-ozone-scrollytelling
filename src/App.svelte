@@ -256,9 +256,9 @@
     </p>
 
     <p>
-      A warming climate is making these days more likely. In Memphis, over 80 days since July – including six days
-      in October – had maximum temperatures of over 90 degrees Fahrenheit. This year’s unseasonably warm late
-      summer and early autumn coincided with the area’s ozone spikes, the EPA air quality data shows.
+      A warming climate is making these days more likely. In Memphis, over 80 days since July — including five
+      days in October — had maximum temperatures higher than 90 degrees Fahrenheit. This year’s unseasonably
+      warm late summer and early autumn coincided with the area’s ozone spikes, the EPA air quality data shows.
     </p>
   </section>
 
