@@ -1,0 +1,166 @@
+{
+  "source": "Memphis_Ozone_Trends_2006-2026.ipynb, Section 5 (area-wide exceedance days: max reading across all Memphis-area EPA monitors each day)",
+  "note": "'current' and 'casac' are cumulative counts (days at or above that level), not mutually exclusive bands -- 'casac' already includes every day counted in 'current'. Use 'days_55_to_70_only' (casac - current) for the non-overlapping 55-70 ppb band; current + days_55_to_70_only = casac.",
+  "data_through": "2026-12-10",
+  "standards": {
+    "current": {
+      "label": "Current EPA standard (70 ppb)",
+      "ppb": 70,
+      "color": "#C44E52"
+    },
+    "casac": {
+      "label": "CASAC-recommended standard (55 ppb)",
+      "ppb": 55,
+      "color": "#DD8452"
+    }
+  },
+  "years": [
+    {
+      "year": 2006,
+      "current": 43,
+      "casac": 110,
+      "days_55_to_70_only": 67,
+      "partial_year": false
+    },
+    {
+      "year": 2007,
+      "current": 46,
+      "casac": 118,
+      "days_55_to_70_only": 72,
+      "partial_year": false
+    },
+    {
+      "year": 2008,
+      "current": 23,
+      "casac": 91,
+      "days_55_to_70_only": 68,
+      "partial_year": false
+    },
+    {
+      "year": 2009,
+      "current": 9,
+      "casac": 52,
+      "days_55_to_70_only": 43,
+      "partial_year": false
+    },
+    {
+      "year": 2010,
+      "current": 24,
+      "casac": 97,
+      "days_55_to_70_only": 73,
+      "partial_year": false
+    },
+    {
+      "year": 2011,
+      "current": 35,
+      "casac": 98,
+      "days_55_to_70_only": 63,
+      "partial_year": false
+    },
+    {
+      "year": 2012,
+      "current": 36,
+      "casac": 98,
+      "days_55_to_70_only": 62,
+      "partial_year": false
+    },
+    {
+      "year": 2013,
+      "current": 4,
+      "casac": 60,
+      "days_55_to_70_only": 56,
+      "partial_year": false
+    },
+    {
+      "year": 2014,
+      "current": 3,
+      "casac": 43,
+      "days_55_to_70_only": 40,
+      "partial_year": false
+    },
+    {
+      "year": 2015,
+      "current": 4,
+      "casac": 55,
+      "days_55_to_70_only": 51,
+      "partial_year": false
+    },
+    {
+      "year": 2016,
+      "current": 8,
+      "casac": 62,
+      "days_55_to_70_only": 54,
+      "partial_year": false
+    },
+    {
+      "year": 2017,
+      "current": 4,
+      "casac": 55,
+      "days_55_to_70_only": 51,
+      "partial_year": false
+    },
+    {
+      "year": 2018,
+      "current": 11,
+      "casac": 57,
+      "days_55_to_70_only": 46,
+      "partial_year": false
+    },
+    {
+      "year": 2019,
+      "current": 4,
+      "casac": 60,
+      "days_55_to_70_only": 56,
+      "partial_year": false
+    },
+    {
+      "year": 2020,
+      "current": 2,
+      "casac": 32,
+      "days_55_to_70_only": 30,
+      "partial_year": false
+    },
+    {
+      "year": 2021,
+      "current": 7,
+      "casac": 45,
+      "days_55_to_70_only": 38,
+      "partial_year": false
+    },
+    {
+      "year": 2022,
+      "current": 13,
+      "casac": 61,
+      "days_55_to_70_only": 48,
+      "partial_year": false
+    },
+    {
+      "year": 2023,
+      "current": 12,
+      "casac": 88,
+      "days_55_to_70_only": 76,
+      "partial_year": false
+    },
+    {
+      "year": 2024,
+      "current": 10,
+      "casac": 78,
+      "days_55_to_70_only": 68,
+      "partial_year": false
+    },
+    {
+      "year": 2025,
+      "current": 7,
+      "casac": 62,
+      "days_55_to_70_only": 55,
+      "partial_year": false
+    },
+    {
+      "year": 2026,
+      "current": 18,
+      "casac": 82,
+      "days_55_to_70_only": 64,
+      "partial_year": true
+    }
+  ]
+}

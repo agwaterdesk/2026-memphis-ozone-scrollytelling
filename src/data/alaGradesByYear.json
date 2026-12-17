@@ -1,0 +1,260 @@
+{
+  "source": "build_notebook_main.py, Section 10 -- American Lung Association 'State of the Air'-style severity-weighted grading, replicated from AirNow daily max 8-hour ozone data. For each day, takes the highest reading across all EPA monitors in a county and classifies it against the EPA Air Quality Index; over each 3-year rolling window, Weighted_Avg = (Orange-days*1.0 + Red-days*1.5 + Purple-days*2.0 + Maroon-days*2.5) / 3, graded A (0.0) / B (0.3-0.9) / C (1.0-2.0) / D (2.1-3.2) / F (3.3+). This is a DIFFERENT methodology than EPA's own design value (exceedanceByYear.json / designValuesByYear.json) -- ALA counts every bad-air day over 3 years and weights by severity, with no exceptional-events exclusion, so a county can get an ALA 'F' while still technically meeting the EPA standard. This replication was checked in Section 10 against ALA's own published State of the Air 2026 numbers for these exact 3 counties' 2022-2024 window and matched closely.",
+  "data_through": "2026 (partial -- the 2024-2026 window's final year is incomplete)",
+  "grades": {
+    "A": {
+      "band": [
+        0,
+        0.3
+      ],
+      "color": "#4C9F4C"
+    },
+    "B": {
+      "band": [
+        0.3,
+        1.0
+      ],
+      "color": "#8CBB6D"
+    },
+    "C": {
+      "band": [
+        1.0,
+        2.1
+      ],
+      "color": "#CCB974"
+    },
+    "D": {
+      "band": [
+        2.1,
+        3.3
+      ],
+      "color": "#DD8452"
+    },
+    "F": {
+      "band": [
+        3.3,
+        null
+      ],
+      "color": "#C44E52"
+    }
+  },
+  "counties": [
+    {
+      "key": "Crittenden",
+      "label": "Crittenden Co., AR",
+      "hatch": "none"
+    },
+    {
+      "key": "DeSoto",
+      "label": "DeSoto Co., MS",
+      "hatch": "diagonal"
+    },
+    {
+      "key": "Shelby",
+      "label": "Shelby Co., TN",
+      "hatch": "cross"
+    }
+  ],
+  "years": [
+    {
+      "year": 2017,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 1.8,
+          "grade": "C",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 0.3,
+          "grade": "B",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 4.5,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 2.5,
+          "grade": "D",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 1.5,
+          "grade": "C",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 6.2,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 1.7,
+          "grade": "C",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 1.5,
+          "grade": "C",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 5.2,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 2.0,
+          "grade": "C",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 1.5,
+          "grade": "C",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 3.7,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 2.3,
+          "grade": "D",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 0.7,
+          "grade": "B",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 2.3,
+          "grade": "D",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 3.5,
+          "grade": "F",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 2.3,
+          "grade": "D",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 5.0,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 4.5,
+          "grade": "F",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 3.7,
+          "grade": "F",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 8.0,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 4.8,
+          "grade": "F",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 4.3,
+          "grade": "F",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 9.8,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 3.7,
+          "grade": "F",
+          "partial": false
+        },
+        "DeSoto": {
+          "weighted_avg": 2.7,
+          "grade": "D",
+          "partial": false
+        },
+        "Shelby": {
+          "weighted_avg": 7.8,
+          "grade": "F",
+          "partial": false
+        }
+      }
+    },
+    {
+      "year": 2026,
+      "counties": {
+        "Crittenden": {
+          "weighted_avg": 2.7,
+          "grade": "D",
+          "partial": true
+        },
+        "DeSoto": {
+          "weighted_avg": 3.0,
+          "grade": "D",
+          "partial": true
+        },
+        "Shelby": {
+          "weighted_avg": 10.3,
+          "grade": "F",
+          "partial": true
+        }
+      }
+    }
+  ]
+}

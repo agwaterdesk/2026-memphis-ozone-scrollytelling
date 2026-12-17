@@ -1,0 +1,14 @@
+{
+  "project": {
+    "name": "2026-memphis-ozone-scrollytelling",
+    "slug": "2026-memphis-ozone-scrollytelling"
+  },
+  "build": {
+    "cdnBaseUrl": "https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/",
+    "embedContainerId": "memphis-ozone-container"
+  },
+  "layout": {
+    "mode": "full",
+    "horizontalPadding": "0"
+  }
+}

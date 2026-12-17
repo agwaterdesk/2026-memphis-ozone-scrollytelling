@@ -1,0 +1,168 @@
+{
+  "source": "shelby_nws_ozone_alerts.ipynb (Shelby County news alerts scraped), Section 5 -- NWS AQAMEG Air Quality Alerts for ozone, Memphis metro (Shelby Co. TN / Crittenden Co. AR / DeSoto Co. MS). 'Advisory day': a same-day health advisory was issued. 'Forecast only': forecast issued, no same-day advisory. Each day counted once. These alerts are issued at Code Orange or worse.",
+  "data_through": "2026-12-11",
+  "categories": {
+    "advisory": {
+      "label": "Advisory day (same-day health advisory issued)",
+      "color": "#c0392b"
+    },
+    "forecast": {
+      "label": "Forecast only (no same-day advisory)",
+      "color": "#DD8452"
+    }
+  },
+  "years": [
+    {
+      "year": 2008,
+      "advisory": 6,
+      "forecast": 7,
+      "total": 13,
+      "codeRedOrWorse": 1,
+      "partial_year": false
+    },
+    {
+      "year": 2009,
+      "advisory": 5,
+      "forecast": 2,
+      "total": 7,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2010,
+      "advisory": 7,
+      "forecast": 1,
+      "total": 8,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2011,
+      "advisory": 16,
+      "forecast": 6,
+      "total": 22,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2012,
+      "advisory": 14,
+      "forecast": 9,
+      "total": 23,
+      "codeRedOrWorse": 1,
+      "partial_year": false
+    },
+    {
+      "year": 2013,
+      "advisory": 1,
+      "forecast": 2,
+      "total": 3,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2014,
+      "advisory": 1,
+      "forecast": 0,
+      "total": 1,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2015,
+      "advisory": 1,
+      "forecast": 0,
+      "total": 1,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2016,
+      "advisory": 5,
+      "forecast": 1,
+      "total": 6,
+      "codeRedOrWorse": 1,
+      "partial_year": false
+    },
+    {
+      "year": 2017,
+      "advisory": 2,
+      "forecast": 4,
+      "total": 6,
+      "codeRedOrWorse": 1,
+      "partial_year": false
+    },
+    {
+      "year": 2018,
+      "advisory": 10,
+      "forecast": 3,
+      "total": 13,
+      "codeRedOrWorse": 1,
+      "partial_year": false
+    },
+    {
+      "year": 2019,
+      "advisory": 3,
+      "forecast": 2,
+      "total": 5,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2020,
+      "advisory": 3,
+      "forecast": 1,
+      "total": 4,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2021,
+      "advisory": 3,
+      "forecast": 4,
+      "total": 7,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2022,
+      "advisory": 12,
+      "forecast": 3,
+      "total": 15,
+      "codeRedOrWorse": 2,
+      "partial_year": false
+    },
+    {
+      "year": 2023,
+      "advisory": 8,
+      "forecast": 4,
+      "total": 12,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2024,
+      "advisory": 8,
+      "forecast": 10,
+      "total": 18,
+      "codeRedOrWorse": 2,
+      "partial_year": false
+    },
+    {
+      "year": 2025,
+      "advisory": 6,
+      "forecast": 4,
+      "total": 10,
+      "codeRedOrWorse": 0,
+      "partial_year": false
+    },
+    {
+      "year": 2026,
+      "advisory": 17,
+      "forecast": 8,
+      "total": 25,
+      "codeRedOrWorse": 1,
+      "partial_year": true
+    }
+  ]
+}

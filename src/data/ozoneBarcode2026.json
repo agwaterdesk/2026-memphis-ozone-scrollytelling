@@ -1,0 +1,2811 @@
+{
+  "window": {
+    "start": "2026-04-01",
+    "end": "2026-12-10"
+  },
+  "sites": [
+    "Edmund Orgill Park Ozone",
+    "Frayser Ozone Monitor",
+    "Hernando",
+    "MARION",
+    "Memphis NCORE site",
+    "Riverview"
+  ],
+  "standard_ppb": 70,
+  "days": [
+    {
+      "date": "2026-04-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 38.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 35.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 34.0,
+        "MARION": 33.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 35.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 33.0,
+        "MARION": 34.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 39.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 38.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 40.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 47.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 48.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 47.0,
+        "MARION": 47.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 50.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 61.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 54.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 53.0,
+        "Hernando": 50.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 48.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 46.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-12",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 47.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 41.0,
+        "Frayser Ozone Monitor": 39.0,
+        "Hernando": 36.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 43.0,
+        "MARION": 41.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 48.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 45.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 43.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 33.0,
+        "Hernando": 38.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 41.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 52.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 52.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 51.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 58.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 59.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 49.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 63.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 57.0,
+        "MARION": 57.0,
+        "Memphis NCORE site": 63.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 48.0,
+        "MARION": 51.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 38.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 35.0,
+        "MARION": 38.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 55.0,
+        "MARION": 54.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 48.0,
+        "MARION": 64.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 29.0,
+        "Hernando": 33.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 26.0,
+        "Hernando": 27.0,
+        "MARION": 27.0,
+        "Memphis NCORE site": 29.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 38.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 46.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 46.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 49.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 53.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 60.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 56.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 62.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 62.0,
+        "Frayser Ozone Monitor": 59.0,
+        "Hernando": 58.0,
+        "MARION": 58.0,
+        "Memphis NCORE site": 64.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 37.0,
+        "MARION": 34.0,
+        "Memphis NCORE site": 40.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 29.0,
+        "Frayser Ozone Monitor": 25.0,
+        "Hernando": 26.0,
+        "MARION": 33.0,
+        "Memphis NCORE site": 29.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 48.0,
+        "Hernando": 50.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 46.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 58.0,
+        "MARION": 56.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 52.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 42.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 62.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 53.0,
+        "Hernando": 54.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-12",
+      "values": {
+        "Edmund Orgill Park Ozone": 58.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 54.0,
+        "MARION": 62.0,
+        "Memphis NCORE site": 59.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 59.0,
+        "MARION": 56.0,
+        "Memphis NCORE site": 63.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 54.0,
+        "Hernando": 52.0,
+        "MARION": 56.0,
+        "Memphis NCORE site": 58.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 54.0,
+        "Hernando": 46.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 60.0,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 48.0,
+        "MARION": 56.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 43.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 35.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 28.0,
+        "MARION": 30.0,
+        "Memphis NCORE site": 35.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 33.0,
+        "Frayser Ozone Monitor": 27.0,
+        "Hernando": 22.0,
+        "MARION": 26.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 25.0,
+        "Frayser Ozone Monitor": 25.0,
+        "Hernando": 28.0,
+        "MARION": 24.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 23.0,
+        "Frayser Ozone Monitor": 24.0,
+        "Hernando": 26.0,
+        "MARION": 25.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 24.0,
+        "Frayser Ozone Monitor": 23.0,
+        "Hernando": 27.0,
+        "MARION": 20.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 33.0,
+        "MARION": 33.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 38.0,
+        "Hernando": 38.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 28.0,
+        "Frayser Ozone Monitor": 27.0,
+        "Hernando": 26.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 32.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 28.0,
+        "MARION": 24.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 31.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 25.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 23.0,
+        "Frayser Ozone Monitor": 23.0,
+        "Hernando": 20.0,
+        "MARION": 27.0,
+        "Memphis NCORE site": 23.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 26.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 27.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 34.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 39.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": 44.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-05-31",
+      "values": {
+        "Edmund Orgill Park Ozone": 39.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 54.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 45.0,
+        "MARION": 47.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 48.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 58.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 52.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 49.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 43.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 58.0,
+        "Frayser Ozone Monitor": 57.0,
+        "Hernando": 47.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 43.0,
+        "Hernando": 37.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 25.0,
+        "Frayser Ozone Monitor": 24.0,
+        "Hernando": 19.0,
+        "MARION": 21.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 30.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 23.0,
+        "MARION": 22.0,
+        "Memphis NCORE site": 29.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 39.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": null,
+        "MARION": 27.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 43.0,
+        "Frayser Ozone Monitor": 39.0,
+        "Hernando": 32.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 41.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": 34.0,
+        "MARION": 29.0,
+        "Memphis NCORE site": 40.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 30.0,
+        "MARION": 27.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 36.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": 30.0,
+        "MARION": 30.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 38.0,
+        "Frayser Ozone Monitor": 38.0,
+        "Hernando": 41.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 38.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 51.0,
+        "MARION": 41.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 66.0,
+        "Hernando": null,
+        "MARION": 58.0,
+        "Memphis NCORE site": 70.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 30.0,
+        "Frayser Ozone Monitor": 29.0,
+        "Hernando": 25.0,
+        "MARION": 26.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 30.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 18.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 28.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 45.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 47.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 32.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 32.0,
+        "Hernando": 25.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 35.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 39.0,
+        "Frayser Ozone Monitor": 38.0,
+        "Hernando": 41.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 49.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 57.0,
+        "Hernando": 35.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 48.0,
+        "Hernando": 39.0,
+        "MARION": 40.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 33.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 26.0,
+        "MARION": 23.0,
+        "Memphis NCORE site": 31.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 26.0,
+        "Frayser Ozone Monitor": 24.0,
+        "Hernando": 23.0,
+        "MARION": 20.0,
+        "Memphis NCORE site": 26.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 27.0,
+        "Frayser Ozone Monitor": 24.0,
+        "Hernando": 23.0,
+        "MARION": 22.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 35.0,
+        "Frayser Ozone Monitor": 29.0,
+        "Hernando": 20.0,
+        "MARION": 23.0,
+        "Memphis NCORE site": 34.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 29.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 33.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 63.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 41.0,
+        "Frayser Ozone Monitor": 54.0,
+        "Hernando": 36.0,
+        "MARION": 63.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 67.0
+      }
+    },
+    {
+      "date": "2026-07-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 40.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 73.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-07-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 38.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 48.0
+      }
+    },
+    {
+      "date": "2026-07-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 47.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 49.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 52.0,
+        "MARION": 54.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": 56.0
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 42.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 43.0,
+        "Frayser Ozone Monitor": 39.0,
+        "Hernando": 42.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": 44.0
+      }
+    },
+    {
+      "date": "2026-07-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 40.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 44.0
+      }
+    },
+    {
+      "date": "2026-07-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 35.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 33.0,
+        "MARION": 33.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": 35.0
+      }
+    },
+    {
+      "date": "2026-07-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 36.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 37.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": 42.0
+      }
+    },
+    {
+      "date": "2026-07-12",
+      "values": {
+        "Edmund Orgill Park Ozone": 38.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 42.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": 42.0
+      }
+    },
+    {
+      "date": "2026-07-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 45.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": 47.0
+      }
+    },
+    {
+      "date": "2026-07-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 36.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": 42.0
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 33.0,
+        "Frayser Ozone Monitor": 37.0,
+        "Hernando": 31.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": 41.0
+      }
+    },
+    {
+      "date": "2026-07-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": 33.0,
+        "MARION": 33.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": 35.0
+      }
+    },
+    {
+      "date": "2026-07-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 31.0,
+        "Frayser Ozone Monitor": 31.0,
+        "Hernando": 34.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 39.0,
+        "Riverview": 35.0
+      }
+    },
+    {
+      "date": "2026-07-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 33.0,
+        "Frayser Ozone Monitor": 33.0,
+        "Hernando": 35.0,
+        "MARION": 31.0,
+        "Memphis NCORE site": 40.0,
+        "Riverview": 37.0
+      }
+    },
+    {
+      "date": "2026-07-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 28.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 30.0,
+        "MARION": 27.0,
+        "Memphis NCORE site": 35.0,
+        "Riverview": 32.0
+      }
+    },
+    {
+      "date": "2026-07-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 35.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 34.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 32.0,
+        "MARION": 41.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-07-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 41.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 48.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 46.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 39.0,
+        "Hernando": 43.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 47.0
+      }
+    },
+    {
+      "date": "2026-07-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 25.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-07-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 32.0,
+        "Frayser Ozone Monitor": 25.0,
+        "Hernando": 22.0,
+        "MARION": 25.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": 30.0
+      }
+    },
+    {
+      "date": "2026-07-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 36.0,
+        "MARION": 38.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 43.0
+      }
+    },
+    {
+      "date": "2026-07-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 40.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": 45.0
+      }
+    },
+    {
+      "date": "2026-07-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 37.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 60.0,
+        "MARION": 41.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": 56.0
+      }
+    },
+    {
+      "date": "2026-07-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 45.0,
+        "Hernando": 53.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": 59.0
+      }
+    },
+    {
+      "date": "2026-07-31",
+      "values": {
+        "Edmund Orgill Park Ozone": 47.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 38.0,
+        "MARION": 34.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": 39.0
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 36.0,
+        "Frayser Ozone Monitor": 37.0,
+        "Hernando": 43.0,
+        "MARION": 37.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": 42.0
+      }
+    },
+    {
+      "date": "2026-08-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 28.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 36.0,
+        "MARION": 31.0,
+        "Memphis NCORE site": 34.0,
+        "Riverview": 34.0
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 43.0,
+        "Hernando": 48.0,
+        "MARION": 40.0,
+        "Memphis NCORE site": 48.0,
+        "Riverview": 48.0
+      }
+    },
+    {
+      "date": "2026-08-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 44.0,
+        "Hernando": 57.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-08-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 78.0,
+        "MARION": 59.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": 65.0
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 59.0,
+        "Frayser Ozone Monitor": 65.0,
+        "Hernando": 59.0,
+        "MARION": 60.0,
+        "Memphis NCORE site": 70.0,
+        "Riverview": 71.0
+      }
+    },
+    {
+      "date": "2026-08-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 38.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 48.0
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 43.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 48.0
+      }
+    },
+    {
+      "date": "2026-08-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 41.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": 47.0
+      }
+    },
+    {
+      "date": "2026-08-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 39.0,
+        "Hernando": 36.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 41.0
+      }
+    },
+    {
+      "date": "2026-08-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 38.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": 41.0
+      }
+    },
+    {
+      "date": "2026-08-12",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 39.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 44.0
+      }
+    },
+    {
+      "date": "2026-08-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 36.0,
+        "MARION": 36.0,
+        "Memphis NCORE site": 46.0,
+        "Riverview": 40.0
+      }
+    },
+    {
+      "date": "2026-08-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 41.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": 43.0
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 43.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 42.0,
+        "MARION": 39.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": 42.0
+      }
+    },
+    {
+      "date": "2026-08-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 36.0,
+        "Hernando": 36.0,
+        "MARION": 34.0,
+        "Memphis NCORE site": 41.0,
+        "Riverview": 37.0
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 47.0,
+        "MARION": 43.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-08-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 53.0,
+        "Hernando": 60.0,
+        "MARION": 59.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 75.0
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 72.0,
+        "MARION": 63.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": 71.0
+      }
+    },
+    {
+      "date": "2026-08-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 57.0,
+        "Hernando": 53.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 71.0,
+        "Riverview": 59.0
+      }
+    },
+    {
+      "date": "2026-08-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 52.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 66.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": 58.0
+      }
+    },
+    {
+      "date": "2026-08-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": 51.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 66.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-23",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 56.0,
+        "MARION": 43.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 61.0,
+        "Hernando": 49.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 85.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 72.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 47.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 69.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 43.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 64.0,
+        "MARION": 47.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 47.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 55.0,
+        "MARION": 47.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-08-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 62.0,
+        "Hernando": 81.0,
+        "MARION": 64.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 74.0
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 43.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 45.0
+      }
+    },
+    {
+      "date": "2026-08-31",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 48.0,
+        "Hernando": 33.0,
+        "MARION": 40.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 43.0
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 52.0,
+        "Frayser Ozone Monitor": 65.0,
+        "Hernando": 38.0,
+        "MARION": 61.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 56.0
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 72.0,
+        "Hernando": 41.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": 55.0
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 69.0,
+        "Frayser Ozone Monitor": 63.0,
+        "Hernando": 37.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 72.0,
+        "Riverview": 49.0
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 57.0,
+        "Hernando": 51.0,
+        "MARION": 54.0,
+        "Memphis NCORE site": 67.0,
+        "Riverview": 67.0
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 57.0,
+        "Hernando": 59.0,
+        "MARION": 57.0,
+        "Memphis NCORE site": 62.0,
+        "Riverview": 64.0
+      }
+    },
+    {
+      "date": "2026-09-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 58.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": 63.0
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 52.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 52.0
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 71.0,
+        "Hernando": 45.0,
+        "MARION": 72.0,
+        "Memphis NCORE site": 63.0,
+        "Riverview": 90.0
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 61.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 45.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 59.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 50.0,
+        "Frayser Ozone Monitor": 44.0,
+        "Hernando": 43.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 54.0,
+        "Riverview": 44.0
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 55.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 56.0
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 44.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 67.0,
+        "Riverview": 57.0
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 61.0,
+        "Hernando": 54.0,
+        "MARION": 58.0,
+        "Memphis NCORE site": 73.0,
+        "Riverview": 61.0
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 44.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 49.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 42.0,
+        "MARION": 43.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 47.0
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 44.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 48.0,
+        "MARION": 56.0,
+        "Memphis NCORE site": 69.0,
+        "Riverview": 66.0
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 78.0,
+        "Hernando": 57.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 83.0,
+        "Riverview": 74.0
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 58.0,
+        "Hernando": 57.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 70.0,
+        "Riverview": 61.0
+      }
+    },
+    {
+      "date": "2026-09-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 50.0,
+        "MARION": 46.0,
+        "Memphis NCORE site": 63.0,
+        "Riverview": 51.0
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 72.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 64.0,
+        "Riverview": 62.0
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 55.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 31.0,
+        "Frayser Ozone Monitor": 30.0,
+        "Hernando": 32.0,
+        "MARION": 32.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": 32.0
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 30.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": 37.0,
+        "MARION": 30.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": 33.0
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": 51.0,
+        "MARION": 42.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 47.0
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 43.0,
+        "Hernando": 54.0,
+        "MARION": 43.0,
+        "Memphis NCORE site": 51.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-09-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 58.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": 54.0
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 58.0,
+        "MARION": 51.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": 58.0
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 73.0,
+        "Hernando": 58.0,
+        "MARION": 73.0,
+        "Memphis NCORE site": 70.0,
+        "Riverview": 71.0
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 64.0,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 52.0,
+        "MARION": 52.0,
+        "Memphis NCORE site": 62.0,
+        "Riverview": 54.0
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 34.0,
+        "MARION": 31.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": 34.0
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "values": {
+        "Edmund Orgill Park Ozone": 18.0,
+        "Frayser Ozone Monitor": 19.0,
+        "Hernando": 23.0,
+        "MARION": 11.0,
+        "Memphis NCORE site": 25.0,
+        "Riverview": 20.0
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "values": {
+        "Edmund Orgill Park Ozone": 17.0,
+        "Frayser Ozone Monitor": 15.0,
+        "Hernando": 19.0,
+        "MARION": 14.0,
+        "Memphis NCORE site": 19.0,
+        "Riverview": 18.0
+      }
+    },
+    {
+      "date": "2026-10-04",
+      "values": {
+        "Edmund Orgill Park Ozone": 37.0,
+        "Frayser Ozone Monitor": 34.0,
+        "Hernando": 36.0,
+        "MARION": 40.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": 39.0
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "values": {
+        "Edmund Orgill Park Ozone": 49.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 52.0,
+        "MARION": 48.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 52.0
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 55.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 58.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": 62.0
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 64.0,
+        "Frayser Ozone Monitor": 66.0,
+        "Hernando": 62.0,
+        "MARION": 63.0,
+        "Memphis NCORE site": 76.0,
+        "Riverview": 74.0
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 64.0,
+        "Frayser Ozone Monitor": 59.0,
+        "Hernando": 72.0,
+        "MARION": 65.0,
+        "Memphis NCORE site": 70.0,
+        "Riverview": 75.0
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 54.0,
+        "Hernando": 58.0,
+        "MARION": 58.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": 61.0
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 46.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 39.0,
+        "MARION": 43.0,
+        "Memphis NCORE site": 47.0,
+        "Riverview": 45.0
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 55.0,
+        "Hernando": 60.0,
+        "MARION": 54.0,
+        "Memphis NCORE site": 65.0,
+        "Riverview": 57.0
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 53.0,
+        "MARION": 53.0,
+        "Memphis NCORE site": 60.0,
+        "Riverview": 55.0
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 40.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 32.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 40.0,
+        "Riverview": 34.0
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 32.0,
+        "Frayser Ozone Monitor": 29.0,
+        "Hernando": 30.0,
+        "MARION": 22.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": 30.0
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 52.0,
+        "Hernando": 54.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 53.0
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 24.0,
+        "Frayser Ozone Monitor": 25.0,
+        "Hernando": 25.0,
+        "MARION": 23.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": 25.0
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "values": {
+        "Edmund Orgill Park Ozone": 30.0,
+        "Frayser Ozone Monitor": 29.0,
+        "Hernando": 33.0,
+        "MARION": 28.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": 31.0
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "values": {
+        "Edmund Orgill Park Ozone": 34.0,
+        "Frayser Ozone Monitor": 35.0,
+        "Hernando": 34.0,
+        "MARION": 35.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": 35.0
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "values": {
+        "Edmund Orgill Park Ozone": 44.0,
+        "Frayser Ozone Monitor": 42.0,
+        "Hernando": null,
+        "MARION": 43.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": 43.0
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 43.0,
+        "Hernando": 46.0,
+        "MARION": 45.0,
+        "Memphis NCORE site": 50.0,
+        "Riverview": 50.0
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "values": {
+        "Edmund Orgill Park Ozone": 51.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 55.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 55.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 56.0,
+        "Hernando": 62.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 59.0,
+        "Riverview": 59.0
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "values": {
+        "Edmund Orgill Park Ozone": 59.0,
+        "Frayser Ozone Monitor": 54.0,
+        "Hernando": 59.0,
+        "MARION": 57.0,
+        "Memphis NCORE site": 61.0,
+        "Riverview": 62.0
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 57.0,
+        "Frayser Ozone Monitor": 51.0,
+        "Hernando": 53.0,
+        "MARION": 55.0,
+        "Memphis NCORE site": 57.0,
+        "Riverview": 55.0
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 54.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 50.0,
+        "MARION": 51.0,
+        "Memphis NCORE site": 53.0,
+        "Riverview": 52.0
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 45.0,
+        "Frayser Ozone Monitor": 41.0,
+        "Hernando": 41.0,
+        "MARION": 47.0,
+        "Memphis NCORE site": 46.0,
+        "Riverview": 46.0
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 48.0,
+        "Frayser Ozone Monitor": 47.0,
+        "Hernando": 48.0,
+        "MARION": 44.0,
+        "Memphis NCORE site": 52.0,
+        "Riverview": 43.0
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 49.0,
+        "Hernando": 51.0,
+        "MARION": null,
+        "Memphis NCORE site": 56.0,
+        "Riverview": 52.0
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "values": {
+        "Edmund Orgill Park Ozone": 56.0,
+        "Frayser Ozone Monitor": 50.0,
+        "Hernando": 51.0,
+        "MARION": 49.0,
+        "Memphis NCORE site": 58.0,
+        "Riverview": 54.0
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 53.0,
+        "Frayser Ozone Monitor": 46.0,
+        "Hernando": 52.0,
+        "MARION": 50.0,
+        "Memphis NCORE site": 56.0,
+        "Riverview": 53.0
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "values": {
+        "Edmund Orgill Park Ozone": 42.0,
+        "Frayser Ozone Monitor": 40.0,
+        "Hernando": 40.0,
+        "MARION": 38.0,
+        "Memphis NCORE site": 45.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 31.0,
+        "Frayser Ozone Monitor": 28.0,
+        "Hernando": null,
+        "MARION": 24.0,
+        "Memphis NCORE site": 34.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 15.0,
+        "Hernando": null,
+        "MARION": 24.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 27.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 15.0,
+        "Memphis NCORE site": 21.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 33.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 18.0,
+        "Memphis NCORE site": 22.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 28.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 27.0,
+        "Memphis NCORE site": 31.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 29.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 31.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 4.0,
+        "Hernando": null,
+        "MARION": 36.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 31.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "values": {
+        "Edmund Orgill Park Ozone": 3.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 30.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 31.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 33.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 35.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 35.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 36.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 37.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 40.0,
+        "Memphis NCORE site": 43.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 39.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 29.0,
+        "Memphis NCORE site": 36.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": 4.0,
+        "Hernando": null,
+        "MARION": 22.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 21.0,
+        "Memphis NCORE site": 25.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 14.0,
+        "Memphis NCORE site": 17.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "values": {
+        "Edmund Orgill Park Ozone": 3.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 18.0,
+        "Memphis NCORE site": 22.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 29.0,
+        "Memphis NCORE site": 31.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 39.0,
+        "Memphis NCORE site": 44.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 35.0,
+        "Memphis NCORE site": 42.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 24.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 28.0,
+        "Memphis NCORE site": 33.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 31.0,
+        "Memphis NCORE site": 38.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 19.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 30.0,
+        "Memphis NCORE site": 37.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 17.0,
+        "Memphis NCORE site": 32.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 29.0,
+        "Memphis NCORE site": 34.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "values": {
+        "Edmund Orgill Park Ozone": null,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 31.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 24.0,
+        "Memphis NCORE site": 27.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 20.0,
+        "Memphis NCORE site": 19.0,
+        "Riverview": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "values": {
+        "Edmund Orgill Park Ozone": 2.0,
+        "Frayser Ozone Monitor": null,
+        "Hernando": null,
+        "MARION": 27.0,
+        "Memphis NCORE site": 30.0,
+        "Riverview": null
+      }
+    }
+  ]
+}

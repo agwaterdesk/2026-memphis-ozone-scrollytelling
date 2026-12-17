@@ -1,0 +1,45 @@
+<!-- Ghost embed bundle (see project.config.json -> build) -->
+<!--
+1. npm run build:embed
+2. Publish docs/ to GitHub (git add -A && git commit && git push) so jsDelivr can serve assets
+3. Paste this block into a Ghost/Mississippi Free Press HTML card
+
+CDN base: https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/
+-->
+
+<style>
+.full-bleed {
+	width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+}
+
+#memphis-ozone-container {
+	isolation: isolate;
+}
+</style>
+
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/assets/index-Coymgz0Z.css">
+
+<div class="full-bleed">
+<div id="memphis-ozone-container" style="width:100%;box-sizing:border-box;padding-inline:0">
+	<p>Loading...</p>
+</div>
+</div>
+
+<script>
+(function () {
+	const script = document.createElement("script");
+	script.type = "module";
+	script.crossOrigin = "anonymous";
+	script.src = "https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/assets/index-D69KdsTN.js";
+	script.addEventListener("error", () => {
+		console.error("Svelte app failed to load from CDN");
+		const container = document.getElementById("memphis-ozone-container");
+		if (container) {
+			container.innerHTML = "<p>Error loading story. If assets load in the browser but not here, your site may block external scripts (CSP). Allow https://cdn.jsdelivr.net in script-src.</p>";
+		}
+	});
+	document.head.appendChild(script);
+})();
+</script>

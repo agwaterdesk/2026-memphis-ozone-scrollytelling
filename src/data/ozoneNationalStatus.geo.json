@@ -1,0 +1,985 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Allegan County, MI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.15064,
+          42.76823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amador County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.76443,
+          38.34261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Baltimore, MD",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.56302,
+          39.36423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Berrien County, MI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.30969,
+          42.19779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Butte County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.72419,
+          39.75977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Calaveras County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.68028,
+          38.20185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chicago, IL-IN-WI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.76514,
+          41.91108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cleveland, OH",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.57618,
+          41.42071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dallas-Fort Worth, TX",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.08444,
+          32.83316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Denver Metro/North Front Range, CO",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.04271,
+          40.05389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Detroit, MI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.14365,
+          42.49722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Paso-Las Cruces, TX-NM",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.46381,
+          31.78829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greater Connecticut, CT",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.48123,
+          41.75531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Houston-Galveston-Brazoria, TX",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.30043,
+          29.71639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Imperial County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.55375,
+          32.92863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kern County (Eastern Kern), CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.18893,
+          35.04944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Las Vegas, NV",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.19199,
+          36.1242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Los Angeles-San Bernardino Counties (West Mojave Desert), CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.29887,
+          34.50693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Los Angeles-South Coast Air Basin, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.7847,
+          34.00446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Louisville, KY-IN",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.70092,
+          38.22523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mariposa County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.77289,
+          37.62851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Milwaukee, WI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.92559,
+          43.13318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morongo Band of Mission Indians, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.83007,
+          33.94471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Muskegon County, MI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.31108,
+          43.27806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nevada County (Western part), CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.05561,
+          39.23348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New York-Northern New Jersey-Long Island, NY-NJ-CT",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7222,
+          40.91918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northern Wasatch Front, UT",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.99574,
+          40.76022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pechanga Band of Luiseno Mission Indians, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.08865,
+          33.44787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Philadelphia-Wilmington-Atlantic City, PA-NJ-MD-DE",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.17164,
+          39.87737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Phoenix-Mesa, AZ",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.89507,
+          33.51989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Riverside County (Coachella Valley), CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.18933,
+          33.77512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sacramento Metro, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.24122,
+          38.68664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Antonio, TX",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.49894,
+          29.47417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Diego County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.96504,
+          32.79243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Francisco Bay Area, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.08025,
+          37.73548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Joaquin Valley, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.72133,
+          36.44983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Luis Obispo (Eastern part), CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.13577,
+          35.4992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sheboygan County, WI",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.71631,
+          43.66737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Southern Wasatch Front, UT",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.68577,
+          40.23888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "St. Louis, MO-IL",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.28164,
+          38.71822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sutter Buttes, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.82036,
+          39.20557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuolumne County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.37855,
+          37.98178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuscan Buttes, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.09277,
+          40.26207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Uinta Basin, UT",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.71535,
+          40.3085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ventura County, CA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.94773,
+          34.31824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Washington, DC-MD-VA",
+        "status": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.04245,
+          38.90619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Atlanta-Sandy Springs-Roswell, GA",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.31077,
+          33.74509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Boise City, ID",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.263,
+          43.58915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lawton, OK",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.42879,
+          34.63298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nashville-Davidson--Murfreesboro--Franklin, TN",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68914,
+          36.13281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waco, TX",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0707,
+          31.65308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wilmington, OH",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.78892,
+          39.42753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Inyo County, CALIFORNIA",
+        "status": "table2-recent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.86535,
+          37.07714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Austin-Round Rock, TX",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.81703,
+          30.41905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Baton Rouge, LA",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.13506,
+          30.41506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carlsbad-Artesia, NM",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.35309,
+          32.27914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Colorado Springs, CO",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.85925,
+          38.90572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dallas-Fort Worth-Arlington, TX",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.03583,
+          32.83496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Denver-Aurora-Lakewood, CO",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.07361,
+          39.71791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kansas City, MO-KS",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.58652,
+          39.202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Killeen-Temple, TX",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5554,
+          31.10521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Las Cruces, NM",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.61538,
+          31.97471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Memphis, TN-MS-AR",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.97707,
+          35.15304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Michigan City-La Porte, IN",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7964,
+          41.67351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oklahoma City, OK",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5073,
+          35.37519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rockford, IL",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.03777,
+          42.33498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "St. Louis, MO-IL",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.29384,
+          38.82504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Toledo, OH",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.54085,
+          41.54624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tulsa, OK",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.02394,
+          36.15075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Whitewater-Elkhorn, WI",
+        "status": "table2-stuck"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48703,
+          42.66218
+        ]
+      }
+    }
+  ]
+}

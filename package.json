@@ -1,0 +1,23 @@
+{
+  "name": "ozone-scrollytelling",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate-embed": "node tasks/generate-embed.js",
+    "build:embed": "npm run build && npm run generate-embed"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "svelte": "^5.57.3",
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "mapbox-gl": "^3.35.0",
+    "sass": "^1.108.2"
+  }
+}
