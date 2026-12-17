@@ -146,7 +146,7 @@
     if (!overlayStickyEl || chartCenteredOverlay) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.intersectionRatio >= 0.6) {
+        if (entry.intersectionRatio >= 0.75) {
           chartCenteredOverlay = true;
         }
       },

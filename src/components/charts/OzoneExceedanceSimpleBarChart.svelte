@@ -158,7 +158,7 @@
     const labelMerged = labelEntered
       .merge(labelSel)
       .attr("x", (d) => x0(d.year) + x0.bandwidth() / 2)
-      .attr("y", (d) => y(d.value) - ($isMobile ? 14 : 8))
+      .attr("y", (d) => y(d.value) - ($isMobile ? 22 : 8))
       .text((d) => d.value);
     const labelByYear = new Map();
     labelMerged.each(function (d) {
