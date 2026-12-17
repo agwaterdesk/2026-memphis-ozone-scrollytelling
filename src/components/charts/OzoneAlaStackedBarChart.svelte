@@ -157,12 +157,14 @@
   }
 
   .grade-table {
+    display: table !important;
     width: 100% !important;
     max-width: 100% !important;
     table-layout: fixed !important;
     border-collapse: separate !important;
     border-spacing: 3px 8px;
     border: none !important;
+    margin: 0 !important;
     box-sizing: border-box !important;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
