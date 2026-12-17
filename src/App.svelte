@@ -29,9 +29,6 @@
 
   const CHART_WIDTH = 760;
   const CHART_HEIGHT = 380;
-  // Taller on mobile -- narrow screens have more room to spare vertically
-  // than horizontally, and a taller y axis gives the lines/bars/ticks more
-  // room to breathe.
   const CHART_HEIGHT_MOBILE = 560;
   const SIDE_CHART_HEIGHT = 520;
   const SIDE_CHART_HEIGHT_MOBILE = 640;
@@ -737,11 +734,6 @@
     align-self: start;
     height: fit-content;
     padding: 1rem;
-    /* Grid items default to min-width: auto, which lets a wide intrinsic
-       child (like the ALA chart's <table>, with 10+ unbreakable year
-       columns) force this item past its track and overflow off the right
-       edge. min-width: 0 lets it actually shrink to fit, like the SVG-based
-       charts already do. */
     min-width: 0;
   }
 

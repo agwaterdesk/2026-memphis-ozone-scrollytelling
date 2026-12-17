@@ -49,8 +49,7 @@
   $effect(() => {
     if (!gx || !gy) return;
     const duration = $reducedMotion ? 0 : 600;
-    // Sparser year labels, sparser still on a mobile screen where the SVG
-    // (and therefore its text) is scaled down further.
+    // Sparser year labels
     const xTickEvery = $isMobile ? 3 : 2;
     const xTickValues = x0.domain().filter((d, i) => i % xTickEvery === 0);
     const yTickCount = $isMobile ? 3 : 5;
@@ -334,8 +333,6 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
-  /* The SVG scales down via viewBox + width:100%, shrinking its text with
-     it -- compensate on narrow screens. */
   @media (max-width: 760px) {
     :global(.axis text) {
       font-size: 22px;

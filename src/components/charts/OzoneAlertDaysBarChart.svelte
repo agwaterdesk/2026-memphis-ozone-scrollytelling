@@ -34,9 +34,6 @@
 
   $effect(() => {
     if (!gx || !gy) return;
-    // ~19 years of data with no filtering crowds every label together,
-    // worse still once shrunk by the mobile viewBox scale-down -- thin them
-    // out there the same way the other bar charts do.
     const allYears = x0.domain();
     const xTickEvery = $isMobile ? 3 : 1;
     const xTickValues = xTickEvery > 1 ? allYears.filter((d, i) => i % xTickEvery === 0) : allYears;
@@ -247,10 +244,6 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
-  /* The SVG scales down via viewBox + width:100%, shrinking its text with
-     it -- compensate on narrow screens. Bar-top total labels get crowded
-     and unreadable at that size, so hide them there instead of shrinking
-     further. */
   @media (max-width: 760px) {
     :global(.axis text) {
       font-size: 22px;

@@ -526,9 +526,6 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
-  /* The SVG scales down via viewBox + width:100%, which shrinks its text
-     proportionally -- on a narrow phone screen that makes 11px tick text
-     render at only a few CSS pixels. Compensate by sizing it up here. */
   @media (max-width: 760px) {
     :global(.axis text) {
       font-size: 22px;
