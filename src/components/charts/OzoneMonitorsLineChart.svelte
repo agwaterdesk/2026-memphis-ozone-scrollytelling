@@ -4,6 +4,7 @@
   import * as d3 from "d3";
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
+  import { isMobile } from "../../utils/viewport.js";
   import { SITE_COLORS, SITE_DISPLAY_NAMES, EPA_CURRENT_PPB } from "../../utils/epaMonitors.js";
 
   const MONOCHROME_GRAY = "#aab2b4";
@@ -115,15 +116,22 @@
 
   $effect(() => {
     if (!gx || !gy) return;
+    const yTickCount = $isMobile ? 3 : 5;
     d3.select(gx)
-      .call(d3.axisBottom(x).ticks(d3.timeMonth.every(1)).tickFormat(d3.timeFormat("%b")).tickSizeOuter(0))
+      .call(
+        d3
+          .axisBottom(x)
+          .ticks(d3.timeMonth.every($isMobile ? 3 : 1))
+          .tickFormat(d3.timeFormat("%b"))
+          .tickSizeOuter(0)
+      )
       .call((g) => g.select(".domain").attr("stroke", "#c9d2d5"));
     d3.select(gy)
-      .call(d3.axisLeft(y).ticks(5))
+      .call(d3.axisLeft(y).ticks(yTickCount))
       .call((g) => g.select(".domain").remove());
 
     // Y-axis unit label
-    const ticks = y.ticks(5);
+    const ticks = y.ticks(yTickCount);
     const topTick = ticks[ticks.length - 1];
     d3.select(gy)
       .selectAll("text.axis-unit")
@@ -435,7 +443,9 @@
 </script>
 
 <div class="chart-wrap">
-  <p class="chart-title">2026 daily maximum ozone levels detected by Memphis-area air monitors</p>
+  <p class="chart-title">
+    {$isMobile ? "2026 daily maximum ozone levels" : "2026 daily maximum ozone levels detected by Memphis-area air monitors"}
+  </p>
 
   <svg viewBox="0 0 {width} {height}" role="img" aria-label="Daily max 8-hour ozone by EPA monitor, 2026">
     <defs>
@@ -459,12 +469,23 @@
   </svg>
 
   <ul class="legend">
-    {#each series as d (d.site)}
-      <li class:dim={highlightSeries && d.site !== highlightSeries}>
-        <span class="swatch" style:background={strokeColor(d.site)}></span>
-        {SITE_DISPLAY_NAMES[d.site] ?? d.site}
+    {#if $isMobile}
+      <li class:dim={highlightSeries && highlightSeries !== EXCEEDANCE_WINDOW_SITE}>
+        <span class="swatch" style:background={strokeColor(EXCEEDANCE_WINDOW_SITE)}></span>
+        {SITE_DISPLAY_NAMES[EXCEEDANCE_WINDOW_SITE]}
       </li>
-    {/each}
+      <li>
+        <span class="swatch" style:background={MONOCHROME_GRAY}></span>
+        Other Memphis-area monitors
+      </li>
+    {:else}
+      {#each series as d (d.site)}
+        <li class:dim={highlightSeries && d.site !== highlightSeries}>
+          <span class="swatch" style:background={strokeColor(d.site)}></span>
+          {SITE_DISPLAY_NAMES[d.site] ?? d.site}
+        </li>
+      {/each}
+    {/if}
   </ul>
 
   <p class="chart-source">Source: EPA Air Quality System/AirNow daily ozone readings</p>
@@ -505,6 +526,15 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
+  /* The SVG scales down via viewBox + width:100%, which shrinks its text
+     proportionally -- on a narrow phone screen that makes 11px tick text
+     render at only a few CSS pixels. Compensate by sizing it up here. */
+  @media (max-width: 760px) {
+    :global(.axis text) {
+      font-size: 22px;
+    }
+  }
+
   :global(.axis line),
   :global(.axis path) {
     stroke: #c9d2d5;
@@ -525,6 +555,12 @@
     stroke: #fff;
     stroke-width: 3px;
     stroke-linejoin: round;
+  }
+
+  @media (max-width: 760px) {
+    :global(.monitors-ref-label) {
+      font-size: 17px;
+    }
   }
 
   :global(.annotation-label) {

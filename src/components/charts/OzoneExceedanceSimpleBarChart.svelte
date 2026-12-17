@@ -4,6 +4,7 @@
   import * as d3 from "d3";
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
+  import { isMobile } from "../../utils/viewport.js";
 
   let {
     data,
@@ -12,7 +13,7 @@
     revealed = false,
     minYear = null,
     highlightYears = null,
-    title = "Days exceeding the current EPA ozone standard, 2013-2026",
+    title = "Days exceeding the EPA ozone standard, 2013-2026",
     entrance = "animate",
   } = $props();
 
@@ -57,9 +58,12 @@
   $effect(() => {
     if (!gx || !gy) return;
     const duration = $reducedMotion ? 0 : 600;
-    // Sparser year labels when wide
+    // Sparser year labels when wide, sparser still on a mobile screen where
+    // the SVG (and therefore its text) is scaled down further.
     const xDomain = x0.domain();
-    const xTickValues = xDomain.length > 15 ? xDomain.filter((d, i) => i % 2 === 0) : xDomain;
+    const xTickEvery = $isMobile ? 3 : xDomain.length > 15 ? 2 : 1;
+    const xTickValues = xTickEvery > 1 ? xDomain.filter((d, i) => i % xTickEvery === 0) : xDomain;
+    const yTickCount = $isMobile ? 3 : 5;
     d3.select(gx)
       .transition("layout")
       .duration(duration)
@@ -70,7 +74,7 @@
       .transition("layout")
       .duration(duration)
       .ease(d3.easeCubicOut)
-      .call(d3.axisLeft(y).ticks(5))
+      .call(d3.axisLeft(y).ticks(yTickCount))
       // Immediate remove
       .selection()
       .select(".domain")
@@ -279,6 +283,19 @@
     fill: #737373;
     font-size: 11px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+
+  /* The SVG scales down via viewBox + width:100%, shrinking its text with
+     it -- compensate on narrow screens. Bar-top value labels get crowded
+     and unreadable at that size, so hide them there instead of shrinking
+     further. */
+  @media (max-width: 760px) {
+    :global(.axis text) {
+      font-size: 22px;
+    }
+    :global(text.bar-label) {
+      display: none;
+    }
   }
 
   :global(.axis line),

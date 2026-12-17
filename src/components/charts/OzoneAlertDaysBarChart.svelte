@@ -4,6 +4,7 @@
   import * as d3 from "d3";
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
+  import { isMobile } from "../../utils/viewport.js";
 
   let { data, width = 760, height = 380, highlightGroup = null, highlightYears = null, revealed = false } = $props();
 
@@ -33,11 +34,18 @@
 
   $effect(() => {
     if (!gx || !gy) return;
+    // ~19 years of data with no filtering crowds every label together,
+    // worse still once shrunk by the mobile viewBox scale-down -- thin them
+    // out there the same way the other bar charts do.
+    const allYears = x0.domain();
+    const xTickEvery = $isMobile ? 3 : 1;
+    const xTickValues = xTickEvery > 1 ? allYears.filter((d, i) => i % xTickEvery === 0) : allYears;
+    const yTickCount = $isMobile ? 3 : 5;
     d3.select(gx)
-      .call(d3.axisBottom(x0).tickSizeOuter(0))
+      .call(d3.axisBottom(x0).tickValues(xTickValues).tickSizeOuter(0))
       .call((g) => g.select(".domain").attr("stroke", "#c9d2d5"));
     d3.select(gy)
-      .call(d3.axisLeft(y).ticks(5))
+      .call(d3.axisLeft(y).ticks(yTickCount))
       .call((g) => g.select(".domain").remove());
   });
 
@@ -182,7 +190,11 @@
 </script>
 
 <div class="chart-wrap">
-  <p class="chart-title">Days when the Shelby County Health Department issued ozone air quality alerts, 2008-2026</p>
+  <p class="chart-title">
+    {$isMobile
+      ? "Days with ozone air quality alerts, 2008-2026"
+      : "Days when the Shelby County Health Department issued ozone air quality alerts, 2008-2026"}
+  </p>
 
   <svg viewBox="0 0 {width} {height}" role="img" aria-label="Days with a Code Orange or worse ozone alert, Memphis area, 2008-2026">
     <g transform="translate({margin.left},{margin.top})">
@@ -233,6 +245,19 @@
     fill: #737373;
     font-size: 11px;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+
+  /* The SVG scales down via viewBox + width:100%, shrinking its text with
+     it -- compensate on narrow screens. Bar-top total labels get crowded
+     and unreadable at that size, so hide them there instead of shrinking
+     further. */
+  @media (max-width: 760px) {
+    :global(.axis text) {
+      font-size: 22px;
+    }
+    :global(text.bar-label) {
+      display: none;
+    }
   }
 
   :global(.axis line),

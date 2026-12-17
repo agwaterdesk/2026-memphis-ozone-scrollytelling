@@ -15,6 +15,7 @@
   import exceedanceByYear from "./data/exceedanceByYear.json";
   import designValuesByYear from "./data/designValuesByYear.json";
   import alaGradesByYear from "./data/alaGradesByYear.json";
+  import { isMobile } from "./utils/viewport.js";
   import {
     monitorLineSteps,
     alertDaysSteps,
@@ -28,7 +29,12 @@
 
   const CHART_WIDTH = 760;
   const CHART_HEIGHT = 380;
+  // Taller on mobile -- narrow screens have more room to spare vertically
+  // than horizontally, and a taller y axis gives the lines/bars/ticks more
+  // room to breathe.
+  const CHART_HEIGHT_MOBILE = 560;
   const SIDE_CHART_HEIGHT = 520;
+  const SIDE_CHART_HEIGHT_MOBILE = 640;
 
   const overlaySections = [
     { key: "monitors", component: OzoneMonitorsLineChart, steps: monitorLineSteps },
@@ -90,7 +96,7 @@
           data: exceedanceByYear,
           highlightYears: step.highlightYears ?? null,
           minYear: step.minYear ?? null,
-          title: `Days with ozone exceeding 70 ppb, ${step.minYear ?? 2006}-2026`,
+          title: "Days exceeding the EPA ozone standard, 2013-2026",
           entrance: step.entrance ?? "animate",
         };
       case "exceedance-stacked":
@@ -153,7 +159,12 @@
   const displaySectionOverlay = $derived(overlaySections[displayStepOverlay.sectionIndex]);
   const ActiveChartOverlay = $derived(displaySectionOverlay.component);
   const chartPropsOverlay = $derived.by(() =>
-    chartPropsFor(displaySectionOverlay, displayStepOverlay, hasEngagedOverlay)
+    chartPropsFor(
+      displaySectionOverlay,
+      displayStepOverlay,
+      hasEngagedOverlay,
+      $isMobile ? CHART_HEIGHT_MOBILE : CHART_HEIGHT
+    )
   );
 
   let activeIndexSideA = $state(undefined);
@@ -171,7 +182,12 @@
   const displaySectionSideA = $derived(sideSectionsA[displayStepSideA.sectionIndex]);
   const ActiveChartSideA = $derived(displaySectionSideA.component);
   const chartPropsSideA = $derived.by(() =>
-    chartPropsFor(displaySectionSideA, displayStepSideA, hasEngagedSideA, SIDE_CHART_HEIGHT)
+    chartPropsFor(
+      displaySectionSideA,
+      displayStepSideA,
+      hasEngagedSideA,
+      $isMobile ? SIDE_CHART_HEIGHT_MOBILE : SIDE_CHART_HEIGHT
+    )
   );
 
   let activeIndexSideB = $state(undefined);
@@ -189,7 +205,12 @@
   const displaySectionSideB = $derived(sideSectionsB[displayStepSideB.sectionIndex]);
   const ActiveChartSideB = $derived(displaySectionSideB.component);
   const chartPropsSideB = $derived.by(() =>
-    chartPropsFor(displaySectionSideB, displayStepSideB, hasEngagedSideB, SIDE_CHART_HEIGHT)
+    chartPropsFor(
+      displaySectionSideB,
+      displayStepSideB,
+      hasEngagedSideB,
+      $isMobile ? SIDE_CHART_HEIGHT_MOBILE : SIDE_CHART_HEIGHT
+    )
   );
 </script>
 

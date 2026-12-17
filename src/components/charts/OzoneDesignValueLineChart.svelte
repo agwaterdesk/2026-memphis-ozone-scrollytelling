@@ -4,6 +4,7 @@
   import * as d3 from "d3";
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
+  import { isMobile } from "../../utils/viewport.js";
   const MONITOR_COLOR = "#9aa3a5";
 
   let {
@@ -122,11 +123,13 @@
 
   $effect(() => {
     if (!gx || !gy) return;
+    const xTickCount = $isMobile ? Math.min(years.length, 4) : Math.min(years.length, 10);
+    const yTickCount = $isMobile ? 3 : 5;
     d3.select(gx)
-      .call(d3.axisBottom(x).ticks(Math.min(years.length, 10)).tickFormat(d3.format("d")).tickSizeOuter(0))
+      .call(d3.axisBottom(x).ticks(xTickCount).tickFormat(d3.format("d")).tickSizeOuter(0))
       .call((g) => g.select(".domain").attr("stroke", "#c9d2d5"));
     d3.select(gy)
-      .call(d3.axisLeft(y).ticks(5))
+      .call(d3.axisLeft(y).ticks(yTickCount))
       .call((g) => g.select(".domain").remove());
   });
 
@@ -405,6 +408,14 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
+  /* The SVG scales down via viewBox + width:100%, shrinking its text with
+     it -- compensate on narrow screens. */
+  @media (max-width: 760px) {
+    :global(.axis text) {
+      font-size: 22px;
+    }
+  }
+
   .chart-source {
     margin: 0.5rem 0 0;
     font-size: 11px;
@@ -430,6 +441,12 @@
     stroke: #fff;
     stroke-width: 3px;
     stroke-linejoin: round;
+  }
+
+  @media (max-width: 760px) {
+    :global(.ref-label) {
+      font-size: 20px;
+    }
   }
 
   .legend {

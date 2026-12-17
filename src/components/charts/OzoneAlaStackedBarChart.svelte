@@ -1,6 +1,8 @@
 <script>
   // ALA "State of the Air" grade table, by county and year.
   // Props: data, highlightCounty (string|string[]|null), revealed (boolean)
+  import { isMobile } from "../../utils/viewport.js";
+
   let { data, width = 760, highlightCounty = null, revealed = false } = $props();
 
   // Sort order: Shelby first
@@ -34,7 +36,11 @@
 </script>
 
 <div class="chart-wrap" style:max-width="{width}px">
-  <p class="chart-title">American Lung Association three-year ozone grades, Memphis-area counties</p>
+  <p class="chart-title">
+    {$isMobile
+      ? "American Lung Association three-year ozone grades"
+      : "American Lung Association three-year ozone grades, Memphis-area counties"}
+  </p>
 
   <div class="table-scroll">
     <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
