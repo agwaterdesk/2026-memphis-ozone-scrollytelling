@@ -276,6 +276,18 @@
     color: #262626;
   }
 
+  @media (max-width: 760px) {
+    .legend {
+      gap: 0.4rem 0.6rem;
+      font-size: 10.5px;
+    }
+
+    .swatch {
+      width: 10px;
+      height: 10px;
+    }
+  }
+
   .legend li {
     display: flex;
     align-items: center;

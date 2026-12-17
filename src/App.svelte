@@ -41,11 +41,21 @@
 
   // Split in two so a plain (no-chart) body-copy section can sit between them
   const sideSectionsA = [
-    { key: "exceedance", component: OzoneExceedanceSimpleBarChart, steps: exceedanceSimpleSideSteps },
+    {
+      key: "exceedance",
+      component: OzoneExceedanceSimpleBarChart,
+      steps: exceedanceSimpleSideSteps,
+      title: "Days exceeding the EPA ozone standard, 2013-2026",
+    },
   ];
 
   const sideSectionsB = [
-    { key: "exceedance", component: OzoneExceedanceSimpleBarChart, steps: exceedanceStandardSteps },
+    {
+      key: "exceedance",
+      component: OzoneExceedanceSimpleBarChart,
+      steps: exceedanceStandardSteps,
+      title: "Days exceeding the EPA ozone standard, 2006-2026",
+    },
     { key: "exceedance-stacked", component: OzoneExceedanceStackedBarChart, steps: exceedanceStackedSteps },
     { key: "ala", component: OzoneAlaStackedBarChart, steps: alaSteps },
     { key: "designvalue", component: OzoneDesignValueLineChart, steps: designValueSteps },
@@ -93,7 +103,7 @@
           data: exceedanceByYear,
           highlightYears: step.highlightYears ?? null,
           minYear: step.minYear ?? null,
-          title: "Days exceeding the EPA ozone standard, 2013-2026",
+          title: section.title ?? "Days exceeding the EPA ozone standard, 2013-2026",
           entrance: step.entrance ?? "animate",
         };
       case "exceedance-stacked":
@@ -536,7 +546,7 @@
   .lede {
     max-width: 640px;
     margin: 0 auto;
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     line-height: 1.7;
   }
 
@@ -616,13 +626,13 @@
   }
 
   .map-frame {
-    width: 70%;
-    max-width: 1300px;
+    width: 55%;
+    max-width: 950px;
     margin: 0 auto;
   }
 
   .map-title {
-    max-width: 1300px;
+    max-width: 950px;
     margin: 0 auto 1rem;
     font-size: 18px;
     font-weight: 700;
@@ -835,31 +845,16 @@
   @media (max-width: 760px) {
     .scrolly-section {
       grid-template-columns: 1fr;
-      grid-template-areas: "stack";
     }
 
     .sticky-chart {
-      grid-area: stack;
       position: sticky;
       top: 3rem;
-      z-index: 0;
+      height: auto;
     }
 
     .scrolly-section :global(.scrolly-steps) {
-      grid-area: stack;
-      z-index: 1;
-    }
-
-    .step {
-      justify-content: center;
-    }
-
-    .step p {
-      opacity: 0.45;
-    }
-
-    .step.active p {
-      opacity: 0.92;
+      margin-top: 0;
     }
   }
 </style>

@@ -88,11 +88,11 @@
         </tbody>
       </table>
     {:else}
-      <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
+      <table class="grade-table grade-table-fixed-width" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
         <colgroup>
           <col class="corner-col" />
           {#each years as yr (yr)}
-            <col />
+            <col class="year-col" />
           {/each}
         </colgroup>
         <thead>
@@ -161,6 +161,15 @@
     border: none !important;
     box-sizing: border-box !important;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+
+  .grade-table.grade-table-fixed-width {
+    width: auto !important;
+    max-width: 100% !important;
+  }
+
+  .year-col {
+    width: 40px;
   }
 
   .corner-col {
