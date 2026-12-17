@@ -148,7 +148,7 @@
   $effect(() => {
     if (!gStandards) return;
     const refs = [
-      { ppb: EPA_CURRENT_PPB, label: `EPA current standard (${EPA_CURRENT_PPB} ppb)`, color: "#898781" },
+      { ppb: EPA_CURRENT_PPB, label: `EPA standard (${EPA_CURRENT_PPB} ppb)`, color: "#898781" },
     ];
     const g = d3.select(gStandards);
     const duration = $reducedMotion ? 0 : INTRO_LIGHTEN_DURATION;
@@ -556,7 +556,7 @@
 
   @media (max-width: 760px) {
     :global(.monitors-ref-label) {
-      font-size: 17px;
+      font-size: 20px;
     }
   }
 

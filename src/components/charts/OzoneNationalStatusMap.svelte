@@ -12,6 +12,14 @@
 
   const BASIN_OUTLINE_COLOR = "#8a9bab";
 
+  // Continental US bounding box -- used to fit the same geographic extent
+  // regardless of container size/aspect ratio (so mobile's narrower, shorter
+  // frame doesn't crop more of the country than desktop shows).
+  const CONUS_BOUNDS = [
+    [-125, 24.5],
+    [-66.5, 49.5],
+  ];
+
   const STATUS_COLORS = {
     designated: "#9aa3a5",
     "table2-recent": "#d98880",
@@ -56,11 +64,16 @@
 
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
 
-    resizeObserver = new ResizeObserver(() => map && map.resize());
+    resizeObserver = new ResizeObserver(() => {
+      if (!map) return;
+      map.resize();
+      map.fitBounds(CONUS_BOUNDS, { padding: 20, duration: 0 });
+    });
     resizeObserver.observe(mapContainer);
 
     map.on("load", () => {
       map.resize();
+      map.fitBounds(CONUS_BOUNDS, { padding: 20, duration: 0 });
 
       // Basin outline (backdrop)
       map.addSource("mississippi-basin", { type: "geojson", data: basinOutline });

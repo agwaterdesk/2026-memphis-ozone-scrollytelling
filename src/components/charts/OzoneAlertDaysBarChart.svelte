@@ -267,7 +267,7 @@
   .legend {
     list-style: none;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 0.6rem 1.1rem;
     margin: 0.75rem 0 0;
     padding: 0;
@@ -281,6 +281,7 @@
     align-items: center;
     gap: 0.4rem;
     opacity: 1;
+    white-space: nowrap;
     transition: opacity 0.3s ease;
   }
 

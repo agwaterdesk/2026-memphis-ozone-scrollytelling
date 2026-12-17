@@ -706,14 +706,34 @@
   }
 
   @media (max-width: 760px) {
+    .overlay-sticky {
+      position: sticky;
+      top: 3rem;
+      height: auto;
+      display: block;
+    }
+
     .overlay-chart-frame {
       padding: 1rem;
     }
 
+    .overlay-scrolly :global(.scrolly-steps) {
+      margin-top: 0;
+    }
+
+    .overlay-step {
+      min-height: 70vh;
+      padding: 0 0.5rem;
+    }
+
     .overlay-card {
       max-width: none;
-      font-size: 1rem;
       padding: 1rem 1.25rem;
+      opacity: 0.45;
+    }
+
+    .overlay-step.active .overlay-card {
+      opacity: 1;
     }
   }
 
@@ -815,15 +835,31 @@
   @media (max-width: 760px) {
     .scrolly-section {
       grid-template-columns: 1fr;
+      grid-template-areas: "stack";
     }
 
     .sticky-chart {
+      grid-area: stack;
       position: sticky;
-      top: 1.5rem;
+      top: 3rem;
+      z-index: 0;
+    }
+
+    .scrolly-section :global(.scrolly-steps) {
+      grid-area: stack;
+      z-index: 1;
     }
 
     .step {
       justify-content: center;
+    }
+
+    .step p {
+      opacity: 0.45;
+    }
+
+    .step.active p {
+      opacity: 0.92;
     }
   }
 </style>

@@ -43,42 +43,88 @@
   </p>
 
   <div class="table-scroll">
-    <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
-      <colgroup>
-        <col class="corner-col" />
-        {#each years as yr (yr)}
-          <col />
-        {/each}
-      </colgroup>
-      <thead>
-        <tr>
-          <th scope="col" class="corner"></th>
-          {#each data.years as yearRow (yearRow.year)}
-            <th scope="col" class="year-head">{yearRow.year}{isPartialYear(yearRow) ? "*" : ""}</th>
+    {#if $isMobile}
+      <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
+        <colgroup>
+          <col class="corner-col" />
+          {#each counties as c (c.key)}
+            <col />
           {/each}
-        </tr>
-      </thead>
-      <tbody>
-        {#each counties as c (c.key)}
-          <tr class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}>
-            <th scope="row" class="county-head">{shortLabel(c.label)}</th>
-            {#each data.years as yearRow (yearRow.year)}
-              {@const cell = cellFor(yearRow, c.key)}
-              <td
-                class="grade-cell"
-                class:revealed
-                style:background={revealed && cell?.grade ? data.grades[cell.grade].color : "#f2f2f2"}
-                style:color={revealed && cell?.grade ? textColor(cell.grade) : "transparent"}
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col" class="corner"></th>
+            {#each counties as c (c.key)}
+              <th
+                scope="col"
+                class="county-head-vertical"
+                class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}
               >
-                {#if cell?.grade}
-                  <span class="grade-letter">{cell.grade}</span>
-                {/if}
-              </td>
+                {shortLabel(c.label)}
+              </th>
             {/each}
           </tr>
-        {/each}
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          {#each data.years as yearRow (yearRow.year)}
+            <tr>
+              <th scope="row" class="year-head-vertical">{yearRow.year}{isPartialYear(yearRow) ? "*" : ""}</th>
+              {#each counties as c (c.key)}
+                {@const cell = cellFor(yearRow, c.key)}
+                <td
+                  class="grade-cell grade-cell-vertical"
+                  class:revealed
+                  class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}
+                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : "#f2f2f2"}
+                  style:color={revealed && cell?.grade ? textColor(cell.grade) : "transparent"}
+                >
+                  {#if cell?.grade}
+                    <span class="grade-letter">{cell.grade}</span>
+                  {/if}
+                </td>
+              {/each}
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    {:else}
+      <table class="grade-table" aria-label="ALA State of the Air-style grade by county and year, 2017-2026">
+        <colgroup>
+          <col class="corner-col" />
+          {#each years as yr (yr)}
+            <col />
+          {/each}
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col" class="corner"></th>
+            {#each data.years as yearRow (yearRow.year)}
+              <th scope="col" class="year-head">{yearRow.year}{isPartialYear(yearRow) ? "*" : ""}</th>
+            {/each}
+          </tr>
+        </thead>
+        <tbody>
+          {#each counties as c (c.key)}
+            <tr class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}>
+              <th scope="row" class="county-head">{shortLabel(c.label)}</th>
+              {#each data.years as yearRow (yearRow.year)}
+                {@const cell = cellFor(yearRow, c.key)}
+                <td
+                  class="grade-cell"
+                  class:revealed
+                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : "#f2f2f2"}
+                  style:color={revealed && cell?.grade ? textColor(cell.grade) : "transparent"}
+                >
+                  {#if cell?.grade}
+                    <span class="grade-letter">{cell.grade}</span>
+                  {/if}
+                </td>
+              {/each}
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    {/if}
   </div>
 
   <p class="partial-note">*2026 data is through Dec. 10</p>
@@ -107,15 +153,29 @@
   }
 
   .grade-table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: separate;
-    border-spacing: 3px 12px;
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: fixed !important;
+    border-collapse: separate !important;
+    border-spacing: 3px 8px;
+    border: none !important;
+    box-sizing: border-box !important;
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   }
 
   .corner-col {
     width: 92px;
+  }
+
+  .corner,
+  .year-head,
+  .county-head,
+  .county-head-vertical,
+  .year-head-vertical,
+  .grade-cell {
+    white-space: normal !important;
+    border: none !important;
+    box-sizing: border-box !important;
   }
 
   .corner {
@@ -127,9 +187,6 @@
     font-weight: 600;
     color: #737373;
     text-align: center;
-    /* No bottom padding: border-spacing alone sets the gap down to the
-       first county row, matching the gap between county rows exactly
-       (those cells carry no vertical padding of their own either). */
     padding: 2px 2px 0;
   }
 
@@ -148,16 +205,43 @@
     opacity: 0.35;
   }
 
+  .county-head-vertical {
+    font-size: 12px;
+    font-weight: 600;
+    color: #262626;
+    text-align: center;
+    padding: 2px 2px 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .county-head-vertical.dim {
+    opacity: 0.35;
+  }
+
+  .year-head-vertical {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #262626;
+    text-align: left;
+    line-height: 1.2;
+    padding-right: 6px;
+  }
+
   .grade-cell {
-    height: 48px;
+    height: 36px;
     border-radius: 4px;
     text-align: center;
     vertical-align: middle;
     transition: background-color 0.4s ease, color 0.4s ease, opacity 0.3s ease;
   }
 
-  tr.dim .grade-cell {
+  tr.dim .grade-cell,
+  .grade-cell.dim {
     opacity: 0.25;
+  }
+
+  .grade-cell.grade-cell-vertical {
+    height: 28px;
   }
 
   .grade-letter {
@@ -201,7 +285,7 @@
     }
 
     .grade-cell {
-      height: 38px;
+      height: 28px;
     }
 
     .grade-letter {
