@@ -254,11 +254,13 @@
   }
 
   .grade-cell {
+    position: relative;
     height: 36px;
     border-radius: 4px;
     text-align: center !important;
     vertical-align: middle !important;
     line-height: 1 !important;
+    padding: 0 !important;
     transition: background-color 0.4s ease, color 0.4s ease, opacity 0.3s ease;
   }
 
@@ -280,7 +282,11 @@
   }
 
   .grade-letter {
-    display: inline-block;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     line-height: 1;
     font-size: 15px;
     font-weight: 700;

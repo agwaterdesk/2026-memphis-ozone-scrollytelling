@@ -140,7 +140,7 @@
   // Chart-centered detection
   let overlayStickyEl;
   let chartCenteredOverlay = $state(false);
-  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.5 : 0;
+  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.4 : 0;
 
   $effect(() => {
     if (!overlayStickyEl || chartCenteredOverlay) return;
@@ -309,15 +309,15 @@
     <p>
       It’s difficult to link a specific source to ozone spikes, since the gas is a result of a mix of pollutants
       drifting and reacting in the air. So it’s hard to say definitively whether
-      these facilities are the cause of Memphis’ rising ozone.
+      these facilities are the cause of Memphis’ rising ozone levels.
     </p>
 
     <p>
       But <a href="https://www.pnas.org/doi/10.1073/pnas.2629795123" target="_blank" rel="noopener noreferrer"
         >research</a
       > published just this December, which used satellite imagery to detect nitrogen oxide emissions, found that
-      emissions spiked after SpaceX’s second power plant started operations late last year. The Colossus 2
-      power plant is located in Southaven, Mississippi, just across the Tennessee border.
+      emissions spiked after a SpaceX power plant started operations last year. The power plant is located in
+      Southaven, Mississippi, just across the Tennessee border.
     </p>
 
     <figure class="story-image">
@@ -374,7 +374,7 @@
     </blockquote>
 
     <p>
-      While the city is a member of Ozone Advance, a voluntary program to help areas currently meeting standards
+      While the Memphis metro region is a member of Ozone Advance, a voluntary program to help areas currently meeting standards
       to maintain them, the program has no binding requirements, Koerber said.
     </p>
 

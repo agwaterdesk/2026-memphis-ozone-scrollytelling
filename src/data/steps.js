@@ -84,7 +84,7 @@ export const exceedanceSimpleSideSteps = [
     id: "exceedance-simple-side-turbines",
     minYear: 2006,
     highlightYears: [2024, 2026],
-    text: "These data centers are powered by methane gas turbines, which emit large amounts of ozone-forming pollutants.",
+    text: "These data centers are primarily powered by methane gas turbines, which emit large amounts of ozone-forming pollutants.",
   },
 ];
 
@@ -154,7 +154,7 @@ export const alaSteps = [
   {
     id: "ala-methodology",
     highlight: null,
-    text: "We replicated the ALA’s methodology through 2026 using EPA monitor data. Our calculations show that Memphis has consistently failed the ALA’s air quality evaluation over the last decade.",
+    text: "We replicated the ALA’s methodology through 2026 using EPA monitoring data. Our calculations show that Memphis has consistently failed the ALA’s air quality evaluation over the last decade.",
   },
   {
     id: "ala-shelby",
