@@ -105,7 +105,7 @@
           data: exceedanceByYear,
           highlightYears: step.highlightYears ?? null,
           minYear: step.minYear ?? null,
-          title: section.title ?? "Days exceeding the EPA ozone standard, 2013-2026",
+          title: step.title ?? section.title ?? "Days exceeding the EPA ozone standard, 2013-2026",
           entrance: step.entrance ?? "animate",
         };
       case "exceedance-stacked":
@@ -229,7 +229,7 @@
   supplies its own. Styling matches agwaterdesk.org so it doesn't look
   foreign.
 -->
-<main>
+<main class:variant-mfp={variant === "mfp"}>
   <section class="lede">
     <p>Smog is back in Memphis.</p>
     <p>
@@ -872,6 +872,10 @@
   @media (prefers-color-scheme: dark) {
     main {
       color: #e8e6e3;
+      background: transparent;
+    }
+
+    main.variant-mfp {
       background: #1a1a1a;
     }
 

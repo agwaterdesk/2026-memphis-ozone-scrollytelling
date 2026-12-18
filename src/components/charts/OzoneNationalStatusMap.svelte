@@ -8,10 +8,13 @@
   import statusData from "../../data/ozoneNationalStatus.geo.json";
   import basinOutline from "../../data/mississippiRiverBasin.geo.json";
   import { isMobile } from "../../utils/viewport.js";
+  import { isDarkMode } from "../../utils/theme.js";
 
   let { height = 680 } = $props();
 
   const BASIN_OUTLINE_COLOR = "#8a9bab";
+  const MAP_STYLE_LIGHT = "mapbox://styles/mapbox/light-v11";
+  const MAP_STYLE_DARK = "mapbox://styles/mapbox/dark-v11";
 
   // Continental US bounding box -- used to fit the same geographic extent
   // regardless of container size/aspect ratio (so mobile's narrower, shorter
@@ -44,6 +47,8 @@
   let map;
   let popup;
   let resizeObserver;
+  let mapIsDark;
+  let interactivityBound = false;
 
   onMount(() => {
     const token = import.meta.env.VITE_MAPBOX_TOKEN;
@@ -53,9 +58,11 @@
     }
     mapboxgl.accessToken = token;
 
+    mapIsDark = $isDarkMode;
+
     map = new mapboxgl.Map({
       container: mapContainer,
-      style: "mapbox://styles/mapbox/light-v11",
+      style: mapIsDark ? MAP_STYLE_DARK : MAP_STYLE_LIGHT,
       center: [-97.5, 38.5],
       zoom: 3.8,
       minZoom: 2.5,
@@ -80,7 +87,9 @@
     map.on("load", () => {
       map.resize();
       fitConus();
+    });
 
+    map.on("style.load", () => {
       // Basin outline (backdrop)
       map.addSource("mississippi-basin", { type: "geojson", data: basinOutline });
       map.addLayer({
@@ -146,24 +155,34 @@
 
       const interactiveLayers = ["ozone-status-circles", "ozone-status-stuck-top"];
 
-      interactiveLayers.forEach((layerId) => {
-        map.on("mouseenter", layerId, (e) => {
-          map.getCanvas().style.cursor = "pointer";
-          const feature = e.features[0];
-          if (popup) popup.remove();
-          popup = new mapboxgl.Popup({ offset: 10, closeButton: false, closeOnClick: false })
-            .setLngLat(feature.geometry.coordinates)
-            .setHTML(`<strong>${feature.properties.name}</strong>`)
-            .addTo(map);
+      if (!interactivityBound) {
+        interactivityBound = true;
+        interactiveLayers.forEach((layerId) => {
+          map.on("mouseenter", layerId, (e) => {
+            map.getCanvas().style.cursor = "pointer";
+            const feature = e.features[0];
+            if (popup) popup.remove();
+            popup = new mapboxgl.Popup({ offset: 10, closeButton: false, closeOnClick: false })
+              .setLngLat(feature.geometry.coordinates)
+              .setHTML(`<strong>${feature.properties.name}</strong>`)
+              .addTo(map);
+          });
+          map.on("mouseleave", layerId, () => {
+            map.getCanvas().style.cursor = "";
+            if (popup) {
+              popup.remove();
+              popup = null;
+            }
+          });
         });
-        map.on("mouseleave", layerId, () => {
-          map.getCanvas().style.cursor = "";
-          if (popup) {
-            popup.remove();
-            popup = null;
-          }
-        });
-      });
+      }
+    });
+
+    $effect(() => {
+      const dark = $isDarkMode;
+      if (!map || dark === mapIsDark) return;
+      mapIsDark = dark;
+      map.setStyle(dark ? MAP_STYLE_DARK : MAP_STYLE_LIGHT);
     });
   });
 

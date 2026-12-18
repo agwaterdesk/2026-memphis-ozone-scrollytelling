@@ -61,28 +61,33 @@ export const exceedanceSimpleSideSteps = [
   {
     id: "exceedance-simple-side-early-2010s",
     minYear: 2006,
+    title: "Days exceeding the EPA ozone standard, 2006-2026",
     text: "Memphis hasn’t seen so many high-ozone days since the early 2010s.",
   },
   {
     id: "exceedance-simple-side-history",
     minYear: 2006,
+    title: "Days exceeding the EPA ozone standard, 2006-2026",
     text: "Tighter federal regulations on vehicle emissions and power plants helped these levels come down dramatically — in Memphis, to an average of just five high-ozone days a year between 2013 and 2020.",
   },
   {
     id: "exceedance-simple-side-rising-again",
     minYear: 2006,
+    title: "Days exceeding the EPA ozone standard, 2006-2026",
     highlightYears: [2021, 2026],
     text: "But since 2021, ozone has been rising again.",
   },
   {
     id: "exceedance-simple-side-data-centers",
     minYear: 2006,
+    title: "Days exceeding the EPA ozone standard, 2006-2026",
     highlightYears: [2024, 2026],
     text: "During that time, Memphis has welcomed several new industrial facilities, including two massive data centers built by SpaceX Super Intelligence, Elon Musk’s artificial intelligence company formerly known as xAI.",
   },
   {
     id: "exceedance-simple-side-turbines",
     minYear: 2006,
+    title: "Days exceeding the EPA ozone standard, 2006-2026",
     highlightYears: [2024, 2026],
     text: "These data centers are primarily powered by methane gas turbines, which emit large amounts of ozone-forming pollutants.",
   },

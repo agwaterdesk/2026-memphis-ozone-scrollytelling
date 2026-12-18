@@ -104,7 +104,7 @@
 
     const sel = d3.select(gBars).selectAll("rect.bar").data(visibleBars, (d) => d.year);
 
-    const barFill = (d) => (d.partial ? CURRENT_YEAR_RED : color);
+    const barFill = (d) => (d.partial && (highlightYears == null || !selected(d)) ? CURRENT_YEAR_RED : color);
 
     const entered = sel
       .enter()
