@@ -269,7 +269,7 @@
     <p>
       Ozone is a gas naturally found in the Earth’s upper atmosphere. Located miles above the ground, this ozone
       layer helps protect the Earth from being seared by the sun’s ultraviolet rays. But when ozone forms close to
-      the ground – from gases emitted from sources like car tailpipes, power plants and data centers – it can harm
+      the ground — from gases emitted from sources like car tailpipes, power plants and data centers — it can harm
       human health.
     </p>
 
@@ -360,7 +360,7 @@
 
     <p>
       When a city like Memphis starts violating air quality standards, the EPA can either designate it as being in
-      “non-attainment” – which comes with strict control measures for industrial facilities and vehicles – or work
+      “nonattainment” — which comes with strict control measures for industrial facilities and vehicles — or work
       with state environmental agencies to take official steps to reduce emissions.
     </p>
 
@@ -389,7 +389,7 @@
 
     <p>
       In June last year, the Southern Environmental Law Center filed a petition to the Environmental Protection
-      Agency to designate the Memphis area in “non-attainment” of the ozone standard. There has been no
+      Agency to designate the Memphis area in “nonattainment” of the ozone standard. There has been no
       response from authorities yet.
     </p>
 
@@ -426,7 +426,7 @@
 
     <p>
       However, nitrogen oxides emitted specifically from point sources like industrial and commercial facilities
-      – which comprise about 30 percent of the county’s total nitrogen oxide emissions – increased during the same
+      — which comprise about 30 percent of the county’s total nitrogen oxide emissions — increased during the same
       time period. That predated the arrival of SpaceX and its turbines.
     </p>
   </section>
@@ -441,7 +441,7 @@
       least the last three years. Most are located in the Mississippi River Basin.
     </p>
 
-    <p>Like Memphis, the EPA has not classified any of these areas in non-attainment.</p>
+    <p>Like Memphis, the EPA has not classified any of these areas in nonattainment.</p>
 
     <div class="map-breakout">
       <div class="map-frame">
@@ -452,7 +452,7 @@
 
     <p>
       This pattern differs from the trend under the previous ozone standard set in 2008. Under that standard,
-      places that were violating but not designated in non-attainment tended to come back into compliance much
+      places that were violating but not designated in nonattainment tended to come back into compliance much
       faster than places that have violated the standard since 2017.
     </p>
 
@@ -464,7 +464,7 @@
     <blockquote class="pull-quote">
       <p>
         “When you have standards in place, you need to use them and you need to follow the law with respect to
-        them. and make sure that the intent of the law, the spirit of the law, which is to protect public health,
+        them, and make sure that the intent of the law, the spirit of the law, which is to protect public health,
         is being upheld and not ignored for convenience sake or other means,” he said.
       </p>
     </blockquote>
@@ -479,7 +479,7 @@
         >Air Quality System</a
       > (AQS), which stores ambient air quality data from monitors across the U.S. For “recent days” where AQS data
       is not available, the EPA reports preliminary data from AirNow, an EPA data partnership. In the Memphis
-      metropolitan area (Shelby County, TN; Crittenden County, AR; and DeSoto County, MS), we accessed data for
+      metropolitan area (Shelby County, TN; Crittenden County, AR; and DeSoto County, MS), we accessed data from
       five monitors consistently reporting between 2006 and 2026, as well as an additional monitor in South Memphis
       that started reporting in July 2026. For each site and for the area as a whole, we calculated the number of
       days per year where the daily eight-hour maximum exceeded the EPA’s current ozone standard (70 ppb) as well as
@@ -506,8 +506,8 @@
       Standards (NAAQS). Ozone design values represent
       the three-year average of the fourth-highest daily maximum ozone levels over an eight-hour period, after the
       EPA eliminates days affected by “exceptional” events. We analyzed the number of places (core-based
-      statistical areas) designated in non-attainment with the current standard and those that are listed as
-      violating but not yet designated in non-attainment, as well as runs across years.
+      statistical areas) designated in nonattainment with the current standard and those that are listed as
+      violating but not yet designated in nonattainment, as well as runs across years.
     </p>
 
     <p>

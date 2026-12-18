@@ -175,11 +175,11 @@
   }
 
   .year-col {
-    width: calc((100% - 70px) / 10) !important;
+    width: calc((100% - 112px) / 10) !important;
   }
 
   .corner-col {
-    width: 70px !important;
+    width: 112px !important;
   }
 
   .corner-col-year {
@@ -202,11 +202,11 @@
   }
 
   .corner {
-    width: 70px !important;
+    width: 112px !important;
   }
 
   .year-head {
-    width: calc((100% - 70px) / 10) !important;
+    width: calc((100% - 112px) / 10) !important;
     font-size: 11.5px;
     font-weight: 600;
     color: #737373;
@@ -220,6 +220,7 @@
     color: #262626;
     text-align: left;
     line-height: 1.2;
+    white-space: nowrap !important;
     overflow-wrap: break-word;
     padding-right: 6px;
     transition: opacity 0.3s ease;
@@ -255,8 +256,8 @@
   .grade-cell {
     height: 36px;
     border-radius: 4px;
-    text-align: center;
-    vertical-align: middle;
+    text-align: center !important;
+    vertical-align: middle !important;
     transition: background-color 0.4s ease, color 0.4s ease, opacity 0.3s ease;
   }
 
@@ -278,7 +279,8 @@
   }
 
   .grade-letter {
-    display: block;
+    display: inline-block;
+    line-height: 1;
     font-size: 15px;
     font-weight: 700;
   }
@@ -300,7 +302,7 @@
   @container (max-width: 480px) {
     .corner-col,
     .corner {
-      width: 64px !important;
+      width: 92px !important;
     }
 
     .county-head {

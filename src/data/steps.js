@@ -66,7 +66,7 @@ export const exceedanceSimpleSideSteps = [
   {
     id: "exceedance-simple-side-history",
     minYear: 2006,
-    text: "Tighter federal regulations on vehicle emissions and power plants helped these levels come down dramatically – in Memphis, to an average of just five high-ozone days a year between 2013 and 2020.",
+    text: "Tighter federal regulations on vehicle emissions and power plants helped these levels come down dramatically — in Memphis, to an average of just five high-ozone days a year between 2013 and 2020.",
   },
   {
     id: "exceedance-simple-side-rising-again",
@@ -164,6 +164,6 @@ export const alaSteps = [
   {
     id: "ala-other-counties",
     highlight: ["DeSoto", "Crittenden"],
-    text: "If scored today, DeSoto County, Mississippi, and Crittenden County, Arkansas – the other two counties that share the Memphis metropolitan region – would also both earn a ‘D’ for 2024-2026.",
+    text: "If scored today, DeSoto County, Mississippi, and Crittenden County, Arkansas — the other two counties that share the Memphis metropolitan region — would also both earn a ‘D’ for 2024-2026.",
   },
 ];
