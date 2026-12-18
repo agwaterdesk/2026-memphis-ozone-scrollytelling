@@ -356,7 +356,7 @@
 
     <blockquote class="pull-quote">
       <p>
-        “That’s what the data says, and nobody can argue that,” Koerber said, who served as deputy director of
+        “That’s what the data says, and nobody can argue that,” said Koerber, who served as deputy director of
         the EPA’s air quality division.
       </p>
     </blockquote>
