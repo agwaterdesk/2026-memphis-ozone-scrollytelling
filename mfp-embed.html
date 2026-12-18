@@ -1,0 +1,86 @@
+<!-- Mississippi Free Press embed bundle (see project.config.json -> build) -->
+<!--
+1. npm run build:embed-mfp
+2. Publish docs/ to GitHub (git add -A && git commit && git push) so jsDelivr can serve assets
+3. Paste this block into their WordPress HTML/code block
+
+CDN base: https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/
+-->
+
+<style>
+.full-bleed {
+	width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+}
+
+#memphis-ozone-container {
+	isolation: isolate;
+}
+
+body.post-template-single-wide .site-content,
+body.page-template-single-wide .site-content,
+body.post-template-single-feature .site-content,
+body.page-template-single-feature .site-content {
+	overflow: visible !important;
+}
+
+body.h-stk #memphis-ozone-container .overlay-sticky {
+	top: 180px !important;
+	height: calc(100vh - 180px) !important;
+}
+body.h-stk #memphis-ozone-container .sticky-chart {
+	top: calc(10rem + 180px) !important;
+}
+@media (max-width: 760px) {
+	body.h-stk #memphis-ozone-container .overlay-sticky {
+		top: 115px !important;
+		height: auto !important;
+	}
+	body.h-stk #memphis-ozone-container .sticky-chart {
+		top: 115px !important;
+	}
+}
+
+#memphis-ozone-container .overlay-card,
+#memphis-ozone-container .step p {
+	opacity: 0.5 !important;
+}
+#memphis-ozone-container .overlay-step.active .overlay-card,
+#memphis-ozone-container .step.active p {
+	opacity: 1 !important;
+}
+@media (max-width: 760px) {
+	#memphis-ozone-container .overlay-card {
+		opacity: 0.45 !important;
+	}
+	#memphis-ozone-container .overlay-step.active .overlay-card {
+		opacity: 1 !important;
+	}
+}
+</style>
+
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/assets/index-BYRjvPwg.css">
+
+<div class="full-bleed">
+<div id="memphis-ozone-container" style="width:100%;box-sizing:border-box;padding-inline:0">
+	<p>Loading...</p>
+</div>
+</div>
+
+<script>
+(function () {
+	const script = document.createElement("script");
+	script.type = "module";
+	script.crossOrigin = "anonymous";
+	script.src = "https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytelling@main/docs/assets/index-CXavET8i.js";
+	script.addEventListener("error", () => {
+		console.error("Svelte app failed to load from CDN");
+		const container = document.getElementById("memphis-ozone-container");
+		if (container) {
+			container.innerHTML = "<p>Error loading story. If assets load in the browser but not here, your site may block external scripts (CSP). Allow https://cdn.jsdelivr.net in script-src.</p>";
+		}
+	});
+	document.head.appendChild(script);
+})();
+</script>

@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "generate-embed": "node tasks/generate-embed.js",
-    "build:embed": "npm run build && npm run generate-embed"
+    "build:embed": "npm run build && npm run generate-embed",
+    "generate-embed-mfp": "node tasks/generate-embed-mfp.js",
+    "build:embed-mfp": "npm run build && npm run generate-embed-mfp"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
