@@ -19,9 +19,6 @@
 
   const margin = { top: 20, right: 20, bottom: 34, left: 42 };
 
-  // Current-year red
-  const CURRENT_YEAR_RED = "#c0392b";
-
   let gx, gy, gBars, gLabels;
 
   // minYear ratchet
@@ -104,7 +101,7 @@
 
     const sel = d3.select(gBars).selectAll("rect.bar").data(visibleBars, (d) => d.year);
 
-    const barFill = (d) => (d.partial && (highlightYears == null || !selected(d)) ? CURRENT_YEAR_RED : color);
+    const barFill = (d) => color;
 
     const entered = sel
       .enter()

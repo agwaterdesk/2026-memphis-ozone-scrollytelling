@@ -20,7 +20,7 @@
   const AREA_COLOR_LIGHT = "#262626";
   const AREA_COLOR_DARK = "#e8e6e3";
   const AREA_COLOR = $derived($isDarkMode ? AREA_COLOR_DARK : AREA_COLOR_LIGHT);
-  const EXCEED_COLOR = "#c0392b";
+  const EXCEED_COLOR = "#d24a3a";
   // Red-overlay start year
   const RECENT_EXCEED_MIN_YEAR = 2022;
   const margin = { top: 20, right: 20, bottom: 30, left: 42 };

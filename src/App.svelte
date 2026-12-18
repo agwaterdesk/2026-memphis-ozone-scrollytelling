@@ -788,11 +788,11 @@
     border-radius: 8px;
     box-shadow: 0 1px 10px rgba(0, 0, 0, 0.08);
     transition: opacity 0.3s ease;
-    opacity: 0.5;
+    opacity: 0.25;
   }
 
   .step.active p {
-    opacity: 1;
+    opacity: 0.93;
   }
 
   .body-copy a {

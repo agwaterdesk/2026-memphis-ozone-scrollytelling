@@ -75,14 +75,8 @@ body.h-stk #${embedContainerId} .sticky-chart {
 #${embedContainerId} .overlay-card {
 	opacity: 0.5 !important;
 }
-#${embedContainerId} .step p {
-	opacity: 0.25 !important;
-}
 #${embedContainerId} .overlay-step.active .overlay-card {
 	opacity: 1 !important;
-}
-#${embedContainerId} .step.active p {
-	opacity: 0.93 !important;
 }
 @media (max-width: 760px) {
 	#${embedContainerId} .overlay-card {
