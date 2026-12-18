@@ -1,6 +1,6 @@
 # 2026-memphis-ozone-scrollytelling
 
-A scrollytelling story about ozone pollution in Memphis, built on Desk's Svelte + Vite template. It uses Svelte 5; see the
+A scrollytelling story about ozone pollution in Memphis, built on the Desk's Svelte + Vite template. It uses Svelte 5; see the
 [migration guide](https://svelte.dev/docs/svelte/v5-migration-guide).
 
 This project uses Svelte 5 runes (`$state`, `$derived`, `$effect`, `$props`)
