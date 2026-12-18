@@ -16,6 +16,7 @@
   import designValuesByYear from "./data/designValuesByYear.json";
   import alaGradesByYear from "./data/alaGradesByYear.json";
   import { isMobile } from "./utils/viewport.js";
+  import { isDarkMode } from "./utils/theme.js";
 
   let { variant = null } = $props();
   import {
@@ -229,7 +230,7 @@
   supplies its own. Styling matches agwaterdesk.org so it doesn't look
   foreign.
 -->
-<main class:variant-mfp={variant === "mfp"}>
+<main class:dark-mode-enabled={$isDarkMode}>
   <section class="lede">
     <p>Smog is back in Memphis.</p>
     <p>
@@ -869,46 +870,40 @@
     }
   }
 
-  @media (prefers-color-scheme: dark) {
-    main {
-      color: #e8e6e3;
-      background: transparent;
-    }
+  main.dark-mode-enabled {
+    color: #e8e6e3;
+    background: transparent;
+  }
 
-    main.variant-mfp {
-      background: #1a1a1a;
-    }
+  main.dark-mode-enabled .map-title {
+    color: #e8e6e3;
+  }
 
-    .map-title {
-      color: #e8e6e3;
-    }
+  main.dark-mode-enabled .pull-quote p {
+    color: #e8e6e3;
+  }
 
-    .pull-quote p {
-      color: #e8e6e3;
-    }
+  main.dark-mode-enabled .overlay-card {
+    background: rgba(36, 36, 34, 0.93);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  }
 
-    .overlay-card {
-      background: rgba(36, 36, 34, 0.93);
-      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
-    }
+  main.dark-mode-enabled .step p {
+    background: #242422;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  }
 
-    .step p {
-      background: #242422;
-      box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
-    }
+  main.dark-mode-enabled .methodology {
+    background: #242422;
+    border-top: 3px solid rgba(255, 255, 255, 0.15);
+    color: #b0ada3;
+  }
 
-    .methodology {
-      background: #242422;
-      border-top: 3px solid rgba(255, 255, 255, 0.15);
-      color: #b0ada3;
-    }
+  main.dark-mode-enabled .methodology-heading {
+    color: #e8e6e3;
+  }
 
-    .methodology-heading {
-      color: #e8e6e3;
-    }
-
-    .methodology p {
-      color: #b0ada3;
-    }
+  main.dark-mode-enabled .methodology p {
+    color: #b0ada3;
   }
 </style>

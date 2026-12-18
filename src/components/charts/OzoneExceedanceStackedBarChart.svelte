@@ -433,17 +433,15 @@
     stroke-width: 1.5px;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .chart-title {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .chart-title {
+    color: #e8e6e3;
+  }
 
-    .legend {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .legend {
+    color: #e8e6e3;
+  }
 
-    :global(.callout-line) {
-      fill: #e8e6e3;
-    }
+  :global(.dark-mode-enabled .callout-line) {
+    fill: #e8e6e3;
   }
 </style>

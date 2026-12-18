@@ -347,17 +347,15 @@
     color: #9a9a9a;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .chart-title {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .chart-title {
+    color: #e8e6e3;
+  }
 
-    .legend {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .legend {
+    color: #e8e6e3;
+  }
 
-    :global(text.bar-label) {
-      fill: #e8e6e3;
-    }
+  :global(.dark-mode-enabled text.bar-label) {
+    fill: #e8e6e3;
   }
 </style>

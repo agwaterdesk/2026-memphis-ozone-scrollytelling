@@ -492,18 +492,16 @@
     height: 4px;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .chart-title {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .chart-title {
+    color: #e8e6e3;
+  }
 
-    .legend {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .legend {
+    color: #e8e6e3;
+  }
 
-    :global(.ref-label) {
-      fill: #a39d93;
-      stroke: #1a1a1a;
-    }
+  :global(.dark-mode-enabled .ref-label) {
+    fill: #a39d93;
+    stroke: #1a1a1a;
   }
 </style>

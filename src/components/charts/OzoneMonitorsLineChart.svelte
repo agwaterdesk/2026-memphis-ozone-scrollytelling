@@ -606,22 +606,20 @@
     flex-shrink: 0;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .chart-title {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .chart-title {
+    color: #e8e6e3;
+  }
 
-    .legend {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .legend {
+    color: #e8e6e3;
+  }
 
-    :global(.annotation-label) {
-      fill: #e8e6e3;
-      stroke: #1a1a1a;
-    }
+  :global(.dark-mode-enabled .annotation-label) {
+    fill: #e8e6e3;
+    stroke: #1a1a1a;
+  }
 
-    :global(.monitors-ref-label) {
-      stroke: #1a1a1a;
-    }
+  :global(.dark-mode-enabled .monitors-ref-label) {
+    stroke: #1a1a1a;
   }
 </style>

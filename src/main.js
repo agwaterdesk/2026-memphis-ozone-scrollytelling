@@ -1,6 +1,7 @@
 import { mount } from 'svelte'
 import App from './App.svelte'
 import projectConfig from '../project.config.json'
+import { setThemeVariant } from './utils/theme.js'
 
 // Embeds (Ghost, etc.) provide a container with the id from
 // project.config.json's build.embedContainerId; local dev/standalone builds
@@ -21,6 +22,9 @@ if (!target) {
 // doesn't replace its existing children.
 target.innerHTML = ''
 
-const app = mount(App, { target, props: { variant: target.dataset.variant || null } })
+const variant = target.dataset.variant || null
+setThemeVariant(variant)
+
+const app = mount(App, { target, props: { variant } })
 
 export default app

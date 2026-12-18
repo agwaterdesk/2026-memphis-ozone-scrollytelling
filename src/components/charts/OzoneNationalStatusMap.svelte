@@ -278,9 +278,7 @@
     color: #9a9a9a;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .legend {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .legend {
+    color: #e8e6e3;
   }
 </style>

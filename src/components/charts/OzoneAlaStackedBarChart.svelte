@@ -336,21 +336,19 @@
     }
   }
 
-  @media (prefers-color-scheme: dark) {
-    .chart-title {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .chart-title {
+    color: #e8e6e3;
+  }
 
-    .county-head {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .county-head {
+    color: #e8e6e3;
+  }
 
-    .county-head-vertical {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .county-head-vertical {
+    color: #e8e6e3;
+  }
 
-    .year-head-vertical {
-      color: #e8e6e3;
-    }
+  :global(.dark-mode-enabled) .year-head-vertical {
+    color: #e8e6e3;
   }
 </style>
