@@ -258,6 +258,7 @@
     border-radius: 4px;
     text-align: center !important;
     vertical-align: middle !important;
+    line-height: 1 !important;
     transition: background-color 0.4s ease, color 0.4s ease, opacity 0.3s ease;
   }
 
