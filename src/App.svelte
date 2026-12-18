@@ -16,6 +16,8 @@
   import designValuesByYear from "./data/designValuesByYear.json";
   import alaGradesByYear from "./data/alaGradesByYear.json";
   import { isMobile } from "./utils/viewport.js";
+
+  let { variant = null } = $props();
   import {
     monitorLineSteps,
     alertDaysSteps,
@@ -140,7 +142,7 @@
   // Chart-centered detection
   let overlayStickyEl;
   let chartCenteredOverlay = $state(false);
-  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * 0.4 : 0;
+  const overlayStepTop = typeof window !== "undefined" ? window.innerHeight * (variant === "mfp" ? 0.3 : 0.4) : 0;
 
   $effect(() => {
     if (!overlayStickyEl || chartCenteredOverlay) return;

@@ -60,7 +60,7 @@ body.h-stk #${embedContainerId} .overlay-sticky {
 	height: calc(100vh - 180px) !important;
 }
 body.h-stk #${embedContainerId} .sticky-chart {
-	top: 300px !important;
+	top: 320px !important;
 }
 @media (max-width: 760px) {
 	body.h-stk #${embedContainerId} .overlay-sticky {
@@ -97,7 +97,7 @@ body.h-stk #${embedContainerId} .sticky-chart {
 <link rel="stylesheet" crossorigin href="${cssUrl}">
 
 <div class="full-bleed">
-<div id="${embedContainerId}" style="${containerStyle}">
+<div id="${embedContainerId}" data-variant="mfp" style="${containerStyle}">
 	<p>Loading...</p>
 </div>
 </div>

@@ -21,6 +21,6 @@ if (!target) {
 // doesn't replace its existing children.
 target.innerHTML = ''
 
-const app = mount(App, { target })
+const app = mount(App, { target, props: { variant: target.dataset.variant || null } })
 
 export default app
