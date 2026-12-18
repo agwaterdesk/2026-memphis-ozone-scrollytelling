@@ -60,7 +60,7 @@ body.h-stk #${embedContainerId} .overlay-sticky {
 	height: calc(100vh - 180px) !important;
 }
 body.h-stk #${embedContainerId} .sticky-chart {
-	top: calc(10rem + 180px) !important;
+	top: 180px !important;
 }
 @media (max-width: 760px) {
 	body.h-stk #${embedContainerId} .overlay-sticky {
@@ -72,9 +72,11 @@ body.h-stk #${embedContainerId} .sticky-chart {
 	}
 }
 
-#${embedContainerId} .overlay-card,
-#${embedContainerId} .step p {
+#${embedContainerId} .overlay-card {
 	opacity: 0.5 !important;
+}
+#${embedContainerId} .step p {
+	opacity: 0.25 !important;
 }
 #${embedContainerId} .overlay-step.active .overlay-card,
 #${embedContainerId} .step.active p {
