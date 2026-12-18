@@ -52,4 +52,4 @@ make github
 
 This runs `npm run build:embed`, copies `dist/` to `docs/`, commits, and
 pushes to GitHub. `docs/` is served by jsDelivr at the `cdnBaseUrl` set in
-`project.config.json`, which both embed snippets point to. 
+`project.config.json`, which both embed snippets point to.
