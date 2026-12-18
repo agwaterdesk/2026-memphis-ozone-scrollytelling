@@ -346,4 +346,18 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #9a9a9a;
   }
+
+  @media (prefers-color-scheme: dark) {
+    .chart-title {
+      color: #e8e6e3;
+    }
+
+    .legend {
+      color: #e8e6e3;
+    }
+
+    :global(text.bar-label) {
+      fill: #e8e6e3;
+    }
+  }
 </style>

@@ -322,4 +322,14 @@
       font-size: 26px;
     }
   }
+
+  @media (prefers-color-scheme: dark) {
+    .chart-title {
+      color: #e8e6e3;
+    }
+
+    :global(text.bar-value) {
+      fill: #e8e6e3;
+    }
+  }
 </style>

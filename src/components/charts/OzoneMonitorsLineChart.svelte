@@ -5,7 +5,8 @@
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
   import { isMobile } from "../../utils/viewport.js";
-  import { SITE_COLORS, SITE_DISPLAY_NAMES, EPA_CURRENT_PPB } from "../../utils/epaMonitors.js";
+  import { isDarkMode } from "../../utils/theme.js";
+  import { SITE_COLORS, SITE_COLORS_DARK, SITE_DISPLAY_NAMES, EPA_CURRENT_PPB } from "../../utils/epaMonitors.js";
 
   const MONOCHROME_GRAY = "#aab2b4";
 
@@ -28,8 +29,10 @@
 
   const margin = { top: 20, right: 20, bottom: 30, left: 42 };
 
+  const siteFillColor = (site) => ($isDarkMode ? SITE_COLORS_DARK : SITE_COLORS)[site] ?? "#888";
+
   const strokeColor = (site) =>
-    monochromeExcept && site !== monochromeExcept ? MONOCHROME_GRAY : SITE_COLORS[site] ?? "#888";
+    monochromeExcept && site !== monochromeExcept ? MONOCHROME_GRAY : siteFillColor(site);
 
   const strokeWidthFor = (site) => {
     if (highlightSeries) return site === highlightSeries ? 2 : 0.8;
@@ -323,16 +326,16 @@
       .append("circle")
       .attr("class", "exceedance-marker")
       .attr("r", 4)
-      .attr("stroke", "#fff")
+      .attr("stroke", $isDarkMode ? "#1a1a1a" : "#fff")
       .attr("stroke-width", 1.2)
       .attr("opacity", 0)
       .attr("cx", (d) => x(d.date))
       .attr("cy", (d) => y(d.value))
-      .attr("fill", (d) => SITE_COLORS[d.site] ?? "#888")
+      .attr("fill", (d) => siteFillColor(d.site))
       .merge(sel)
       .attr("cx", (d) => x(d.date))
       .attr("cy", (d) => y(d.value))
-      .attr("fill", (d) => SITE_COLORS[d.site] ?? "#888")
+      .attr("fill", (d) => siteFillColor(d.site))
       .transition("highlight")
       .duration(duration)
       .attr("opacity", 1);
@@ -392,7 +395,7 @@
       .append("circle")
       .attr("class", "official-exceedance-marker")
       .attr("r", 4)
-      .attr("stroke", "#fff")
+      .attr("stroke", $isDarkMode ? "#1a1a1a" : "#fff")
       .attr("stroke-width", 1.2)
       .attr("opacity", 0)
       .attr("cx", (d) => x(d.date))
@@ -430,8 +433,8 @@
 
     g.append("circle")
       .attr("r", 4.5)
-      .attr("fill", SITE_COLORS[annotate.site] ?? "#888")
-      .attr("stroke", "#fff")
+      .attr("fill", siteFillColor(annotate.site))
+      .attr("stroke", $isDarkMode ? "#1a1a1a" : "#fff")
       .attr("stroke-width", 1.5);
 
     g.append("text").attr("class", "annotation-label").attr("x", 9).attr("y", -8).text(annotate.label);
@@ -601,5 +604,24 @@
     border-radius: 1.5px;
     display: inline-block;
     flex-shrink: 0;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .chart-title {
+      color: #e8e6e3;
+    }
+
+    .legend {
+      color: #e8e6e3;
+    }
+
+    :global(.annotation-label) {
+      fill: #e8e6e3;
+      stroke: #1a1a1a;
+    }
+
+    :global(.monitors-ref-label) {
+      stroke: #1a1a1a;
+    }
   }
 </style>

@@ -7,6 +7,15 @@ export const SITE_COLORS = {
   "Riverview": "#2a6fb0",
 };
 
+export const SITE_COLORS_DARK = {
+  "Edmund Orgill Park Ozone": "#d18600",
+  "Frayser Ozone Monitor": "#db7099",
+  "Hernando": "#008300",
+  "MARION": "#5b4fbd",
+  "Memphis NCORE site": "#e34948",
+  "Riverview": "#2a6fb0",
+};
+
 // Reader-facing monitor names
 export const SITE_DISPLAY_NAMES = {
   "Edmund Orgill Park Ozone": "Edmund Orgill Park (Shelby County, TN)",

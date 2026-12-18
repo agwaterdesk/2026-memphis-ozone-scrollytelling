@@ -2,6 +2,7 @@
   // ALA "State of the Air" grade table, by county and year.
   // Props: data, highlightCounty (string|string[]|null), revealed (boolean)
   import { isMobile } from "../../utils/viewport.js";
+  import { isDarkMode } from "../../utils/theme.js";
 
   let { data, width = 760, highlightCounty = null, revealed = false } = $props();
 
@@ -79,7 +80,7 @@
                   class="grade-cell grade-cell-vertical"
                   class:revealed
                   class:dim={highlightedCounties && !highlightedCounties.includes(c.key)}
-                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : "#f2f2f2"}
+                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : $isDarkMode ? "#2a2a28" : "#f2f2f2"}
                   style:color={revealed && cell?.grade ? textColor(cell.grade) : "transparent"}
                 >
                   {#if cell?.grade}
@@ -116,7 +117,7 @@
                 <td
                   class="grade-cell"
                   class:revealed
-                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : "#f2f2f2"}
+                  style:background={revealed && cell?.grade ? data.grades[cell.grade].color : $isDarkMode ? "#2a2a28" : "#f2f2f2"}
                   style:color={revealed && cell?.grade ? textColor(cell.grade) : "transparent"}
                 >
                   {#if cell?.grade}
@@ -332,6 +333,24 @@
 
     .grade-letter {
       font-size: 12px;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .chart-title {
+      color: #e8e6e3;
+    }
+
+    .county-head {
+      color: #e8e6e3;
+    }
+
+    .county-head-vertical {
+      color: #e8e6e3;
+    }
+
+    .year-head-vertical {
+      color: #e8e6e3;
     }
   }
 </style>

@@ -868,4 +868,43 @@
       font-size: 1rem;
     }
   }
+
+  @media (prefers-color-scheme: dark) {
+    main {
+      color: #e8e6e3;
+      background: #1a1a1a;
+    }
+
+    .map-title {
+      color: #e8e6e3;
+    }
+
+    .pull-quote p {
+      color: #e8e6e3;
+    }
+
+    .overlay-card {
+      background: rgba(36, 36, 34, 0.93);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
+    }
+
+    .step p {
+      background: #242422;
+      box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
+    }
+
+    .methodology {
+      background: #242422;
+      border-top: 3px solid rgba(255, 255, 255, 0.15);
+      color: #b0ada3;
+    }
+
+    .methodology-heading {
+      color: #e8e6e3;
+    }
+
+    .methodology p {
+      color: #b0ada3;
+    }
+  }
 </style>

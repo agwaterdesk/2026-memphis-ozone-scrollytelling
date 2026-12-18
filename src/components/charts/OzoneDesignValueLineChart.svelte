@@ -5,6 +5,7 @@
   import "d3-transition";
   import { reducedMotion } from "../../utils/reducedMotion.js";
   import { isMobile } from "../../utils/viewport.js";
+  import { isDarkMode } from "../../utils/theme.js";
   const MONITOR_COLOR = "#9aa3a5";
 
   let {
@@ -16,7 +17,9 @@
     revealed = false,
   } = $props();
 
-  const AREA_COLOR = "#262626";
+  const AREA_COLOR_LIGHT = "#262626";
+  const AREA_COLOR_DARK = "#e8e6e3";
+  const AREA_COLOR = $derived($isDarkMode ? AREA_COLOR_DARK : AREA_COLOR_LIGHT);
   const EXCEED_COLOR = "#c0392b";
   // Red-overlay start year
   const RECENT_EXCEED_MIN_YEAR = 2022;
@@ -487,5 +490,20 @@
 
   .area-swatch {
     height: 4px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .chart-title {
+      color: #e8e6e3;
+    }
+
+    .legend {
+      color: #e8e6e3;
+    }
+
+    :global(.ref-label) {
+      fill: #a39d93;
+      stroke: #1a1a1a;
+    }
   }
 </style>

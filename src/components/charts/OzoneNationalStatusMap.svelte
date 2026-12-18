@@ -258,4 +258,10 @@
     font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
     color: #9a9a9a;
   }
+
+  @media (prefers-color-scheme: dark) {
+    .legend {
+      color: #e8e6e3;
+    }
+  }
 </style>
