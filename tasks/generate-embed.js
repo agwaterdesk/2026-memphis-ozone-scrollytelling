@@ -52,10 +52,11 @@ CDN base: ${base}
 	isolation: isolate;
 }
 
-@media (max-width: 760px) {
-	#${embedContainerId} main {
-		padding-left: 0 !important;
-		padding-right: 0 !important;
+@media (min-width: 761px) {
+	#${embedContainerId} .lede,
+	#${embedContainerId} .body-copy,
+	#${embedContainerId} .pull-quote p {
+		max-width: 700px !important;
 	}
 }
 </style>

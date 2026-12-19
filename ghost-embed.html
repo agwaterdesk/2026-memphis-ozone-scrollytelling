@@ -18,10 +18,11 @@ CDN base: https://cdn.jsdelivr.net/gh/agwaterdesk/2026-memphis-ozone-scrollytell
 	isolation: isolate;
 }
 
-@media (max-width: 760px) {
-	#memphis-ozone-container main {
-		padding-left: 0 !important;
-		padding-right: 0 !important;
+@media (min-width: 761px) {
+	#memphis-ozone-container .lede,
+	#memphis-ozone-container .body-copy,
+	#memphis-ozone-container .pull-quote p {
+		max-width: 700px !important;
 	}
 }
 </style>
