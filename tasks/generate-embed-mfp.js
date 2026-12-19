@@ -95,6 +95,7 @@ body.h-stk #${embedContainerId} .sticky-chart {
 #${embedContainerId} .pull-quote p {
 	color: #111 !important;
 	font-size: 20px !important;
+	font-family: "Source+Sans+3", Helvetica, sans-serif !important;
 }
 @media (max-width: 760px) {
 	#${embedContainerId} .lede,
@@ -103,8 +104,8 @@ body.h-stk #${embedContainerId} .sticky-chart {
 		font-size: 18px !important;
 	}
 	#${embedContainerId} main {
-		padding-left: 18px !important;
-		padding-right: 18px !important;
+		padding-left: 0 !important;
+		padding-right: 0 !important;
 	}
 }
 </style>
