@@ -73,7 +73,7 @@
         <tbody>
           {#each data.years as yearRow (yearRow.year)}
             <tr>
-              <th scope="row" class="year-head-vertical">{yearRow.year}{isPartialYear(yearRow) ? "*" : ""}</th>
+              <th scope="row" class="year-head-vertical">{yearRow.year}</th>
               {#each counties as c (c.key)}
                 {@const cell = cellFor(yearRow, c.key)}
                 <td
