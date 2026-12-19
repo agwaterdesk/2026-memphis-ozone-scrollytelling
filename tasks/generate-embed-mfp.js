@@ -86,6 +86,27 @@ body.h-stk #${embedContainerId} .sticky-chart {
 		opacity: 1 !important;
 	}
 }
+
+#${embedContainerId} main {
+	color: #111 !important;
+}
+#${embedContainerId} .lede,
+#${embedContainerId} .body-copy,
+#${embedContainerId} .pull-quote p {
+	color: #111 !important;
+	font-size: 20px !important;
+}
+@media (max-width: 760px) {
+	#${embedContainerId} .lede,
+	#${embedContainerId} .body-copy,
+	#${embedContainerId} .pull-quote p {
+		font-size: 18px !important;
+	}
+	#${embedContainerId} main {
+		padding-left: 18px !important;
+		padding-right: 18px !important;
+	}
+}
 </style>
 
 <link rel="stylesheet" crossorigin href="${cssUrl}">
