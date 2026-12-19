@@ -92,15 +92,20 @@ body.h-stk #${embedContainerId} .sticky-chart {
 }
 #${embedContainerId} .lede,
 #${embedContainerId} .body-copy,
-#${embedContainerId} .pull-quote p {
+#${embedContainerId} .pull-quote p,
+#${embedContainerId} .overlay-card,
+#${embedContainerId} .step p {
 	color: #111 !important;
 	font-size: 20px !important;
 	font-family: "Source+Sans+3", Helvetica, sans-serif !important;
+	line-height: 1.6 !important;
 }
 @media (max-width: 760px) {
 	#${embedContainerId} .lede,
 	#${embedContainerId} .body-copy,
-	#${embedContainerId} .pull-quote p {
+	#${embedContainerId} .pull-quote p,
+	#${embedContainerId} .overlay-card,
+	#${embedContainerId} .step p {
 		font-size: 18px !important;
 	}
 	#${embedContainerId} main {
