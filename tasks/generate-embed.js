@@ -51,6 +51,13 @@ CDN base: ${base}
 #${embedContainerId} {
 	isolation: isolate;
 }
+
+@media (max-width: 760px) {
+	#${embedContainerId} main {
+		padding-left: 0 !important;
+		padding-right: 0 !important;
+	}
+}
 </style>
 
 <link rel="stylesheet" crossorigin href="${cssUrl}">
