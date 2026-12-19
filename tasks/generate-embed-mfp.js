@@ -100,6 +100,16 @@ body.h-stk #${embedContainerId} .sticky-chart {
 	font-family: "Source+Sans+3", Helvetica, sans-serif !important;
 	line-height: 1.6 !important;
 }
+#${embedContainerId} .section-heading {
+	color: #111 !important;
+	font-family: Lora, Georgia, serif !important;
+	font-size: 28px !important;
+	font-weight: 900 !important;
+	line-height: 33.6px !important;
+}
+#${embedContainerId} .methodology p {
+	font-family: "Source+Sans+3", Helvetica, sans-serif !important;
+}
 @media (max-width: 760px) {
 	#${embedContainerId} .lede,
 	#${embedContainerId} .body-copy,
@@ -111,6 +121,13 @@ body.h-stk #${embedContainerId} .sticky-chart {
 	#${embedContainerId} main {
 		padding-left: 0 !important;
 		padding-right: 0 !important;
+	}
+	#${embedContainerId} .section-heading {
+		color: #111 !important;
+		font-family: Lora, Georgia, serif !important;
+		font-size: 23.4px !important;
+		font-weight: 900 !important;
+		line-height: 28.08px !important;
 	}
 }
 </style>
