@@ -366,7 +366,9 @@
 
   @media (max-width: 760px) {
     .legend {
-      gap: 0.4rem 0.6rem;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 0.3rem 0.6rem;
       font-size: 10.5px;
     }
 
