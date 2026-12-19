@@ -2,7 +2,7 @@
   "source": "Official EPA ozone design-value workbooks (EPA Ozone design values/ -- 20 published windows, window-ending years 2005-2025), parsed directly from EPA's own published Table4/Table5 site-status tables for the 5 Memphis-area monitors. A site's design value for window-ending year Y is the 3-year average of its annual 4th-highest daily max 8-hour reading, for the window ending in Y. The area design value (used for official attainment/nonattainment determination) is the HIGHEST valid monitor design value among the 5 that year. 2026's window (2024-2026) hasn't closed/been published yet, so it's left out entirely rather than shown as an estimate.",
   "data_through": "2025 (official)",
   "standards": {
-    "current": { "label": "EPA current standard (70 ppb)", "ppb": 70, "color": "#898781" },
+    "current": { "label": "EPA standard (70 ppb)", "ppb": 70, "color": "#898781" },
     "casac": { "label": "CASAC-recommended level (55 ppb)", "ppb": 55, "color": "#c3c2b7" }
   },
   "sites": {

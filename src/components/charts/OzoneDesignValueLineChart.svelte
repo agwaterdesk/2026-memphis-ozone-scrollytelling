@@ -446,7 +446,7 @@
 
   @media (max-width: 760px) {
     :global(.ref-label) {
-      font-size: 20px;
+      font-size: 22px;
     }
   }
 
