@@ -60,7 +60,7 @@ body.h-stk #${embedContainerId} .overlay-sticky {
 	height: calc(100vh - 180px) !important;
 }
 body.h-stk #${embedContainerId} .sticky-chart {
-	top: 320px !important;
+	top: 260px !important;
 }
 @media (max-width: 760px) {
 	body.h-stk #${embedContainerId} .overlay-sticky {
