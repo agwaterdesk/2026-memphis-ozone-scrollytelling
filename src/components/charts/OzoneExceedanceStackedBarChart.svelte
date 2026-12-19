@@ -257,7 +257,6 @@
     <g transform="translate({margin.left},{margin.top})">
       <g bind:this={gx} transform="translate(0,{innerH})" class="axis axis-x"></g>
       <g bind:this={gy} class="axis axis-y"></g>
-      <text class="axis-unit" x="-9" y="-8" text-anchor="end">ppb</text>
       <g bind:this={gBars}></g>
       <g bind:this={gCallout}></g>
       {#if rightAnnotation}
